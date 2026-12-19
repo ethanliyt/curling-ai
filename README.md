@@ -208,4 +208,6 @@ T="build/test/Chess On Ice AI Test.app"
 ```
 
 The folder can be moved or renamed: the launchers, the build scripts and the Python environment
-(`.venv`) find their own location.
+(`.venv`) find their own location. Move `.venv` with it (some copy tools skip it); without it, make a
+new one with `python3 -m venv --system-site-packages .venv` and
+`.venv/bin/python -m pip install -r requirements.txt`.

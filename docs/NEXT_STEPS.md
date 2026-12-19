@@ -139,6 +139,25 @@
     order (2,185 renamed). End to end, one headless end of the real engine against the new bridge
     passed: hint, grade, an Undo during the AI's think, an engine restart with a stone on its way,
     and a retake of the AI's last stone.
+- **Runs from any folder (2026-12-19)**: moved out of the temporary folder the first sessions used.
+  - The launchers and both build scripts already worked from their own location. A full rebuild in a
+    copy under another folder name (with a space) gave 0 errors and a valid signature; the bridge
+    DLL's hash changes with the folder (its debug path is inside), its size does not.
+  - The Python environment's helper scripts (`.venv/bin/pip`, `pytest`, `numba`, and `activate` for
+    bash and zsh) named the first folder; they now find their own. Checked from a copy under another
+    folder name: `pip`, `pytest` and `activate` resolve there and the 35 tests pass. `activate.csh`
+    and `activate.fish` still name the first folder (unused).
+  - The fix round's end-to-end checks moved from a temporary folder into `tools/`: `e2e_smoke.py` (one
+    end of the real engine), `drill_smoke.py` (a drill session), `worker_orphan_check.py`. With
+    `bridge_retake_check.py` (32/32) they all pass against the project's own test copy,
+    `build/test/Chess On Ice AI Test.app`, rebuilt with the current bridge by
+    `build/test/build_test_app.sh`. The README lists the commands.
+  - **What the app's move leaves out**: it copied every file byte for byte (the two game copies'
+    signatures verify) except `.venv` and `.git`, and it reset every file's time. So after such a
+    move: copy `.venv` over (or rebuild it: `requirements.txt` matches `pip freeze --local`), and
+    `touch` the installed `CurlingBridge.dll`, because the launchers rebuild the game copy when a
+    source is newer than it (a rebuild also works, it is just not the build that was tested). Both
+    done in `Desktop/curling AI`; the two 440 MB debug logs from 12-09 were deleted there.
 - **Power (2026-12-12)**: the bridge paces the game (it ran flat out before): 60 fps while stones move,
   the AI throws or you use the game; after 2 quiet seconds 20 (drawing 10) in front, 10 behind other
   windows. At the start screen the game's energy impact went from 13 to 3–4 (CPU 20% to about 10%).
