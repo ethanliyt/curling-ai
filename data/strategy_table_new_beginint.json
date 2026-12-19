@@ -1,0 +1,410 @@
+{
+ "c01": [
+  {
+   "name": "draw to the top twelve-foot",
+   "wp": 0.4809,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the top twelve-foot",
+   "wp": 0.4808,
+   "make": 0.133
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.4805,
+   "make": 0.141
+  }
+ ],
+ "c02": [
+  {
+   "name": "draw to the left four-foot",
+   "wp": 0.5185,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the right four-foot",
+   "wp": 0.5185,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.5183,
+   "make": 0.141
+  }
+ ],
+ "c03": [
+  {
+   "name": "draw to the button",
+   "wp": 0.5684,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5682,
+   "make": 0.125
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5679,
+   "make": 0.141
+  }
+ ],
+ "c04": [
+  {
+   "name": "draw to the right four-foot",
+   "wp": 0.5221,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.5215,
+   "make": 0.141
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5213,
+   "make": 0.141
+  }
+ ],
+ "c05": [
+  {
+   "name": "draw to the top twelve-foot",
+   "wp": 0.8597,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.8594,
+   "make": 0.141
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.8593,
+   "make": 0.141
+  }
+ ],
+ "c06": [
+  {
+   "name": "tap back Y1",
+   "wp": 0.2379,
+   "make": 0.43
+  },
+  {
+   "name": "tap back Y1",
+   "wp": 0.2378,
+   "make": 0.406
+  },
+  {
+   "name": "tap back Y1",
+   "wp": 0.2375,
+   "make": 0.367
+  }
+ ],
+ "c07": [
+  {
+   "name": "tap back Y2",
+   "wp": 0.3438,
+   "make": 0.195
+  },
+  {
+   "name": "tap back Y2",
+   "wp": 0.3125,
+   "make": 0.156
+  },
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.2891,
+   "make": 0.312
+  }
+ ],
+ "c08": [
+  {
+   "name": "raise B6",
+   "wp": 0.5936,
+   "make": 0.359
+  },
+  {
+   "name": "freeze to our B3",
+   "wp": 0.5925,
+   "make": 0.047
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5746,
+   "make": 0.18
+  }
+ ],
+ "c09": [
+  {
+   "name": "tap back B1",
+   "wp": 0.5354,
+   "make": 0.297
+  },
+  {
+   "name": "tick their B4 to the right (tap weight)",
+   "wp": 0.5241,
+   "make": 0.438
+  },
+  {
+   "name": "tap back B4",
+   "wp": 0.5197,
+   "make": 0.531
+  }
+ ],
+ "c10": [
+  {
+   "name": "medium centre guard",
+   "wp": 0.2891,
+   "make": 0.289
+  },
+  {
+   "name": "tight centre guard",
+   "wp": 0.2891,
+   "make": 0.266
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.289,
+   "make": 0.305
+  }
+ ],
+ "c11": [
+  {
+   "name": "draw to the button",
+   "wp": 0.3127,
+   "make": 0.148
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.3119,
+   "make": 0.141
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.3108,
+   "make": 0.125
+  }
+ ],
+ "c12": [
+  {
+   "name": "tap back B1",
+   "wp": 0.4162,
+   "make": 0.234
+  },
+  {
+   "name": "tap back B2",
+   "wp": 0.4107,
+   "make": 0.531
+  },
+  {
+   "name": "tap back B2",
+   "wp": 0.4059,
+   "make": 0.539
+  }
+ ],
+ "c13": [
+  {
+   "name": "hit Y2 and stay (peel weight)",
+   "wp": 0.3816,
+   "make": 0.586
+  },
+  {
+   "name": "hit Y2 and stay (normal weight)",
+   "wp": 0.3811,
+   "make": 0.555
+  },
+  {
+   "name": "hit Y2 and roll right (peel weight)",
+   "wp": 0.3781,
+   "make": 0.555
+  }
+ ],
+ "c14": [
+  {
+   "name": "double: B2 and B4 (control weight)",
+   "wp": 0.3633,
+   "make": 0.078
+  },
+  {
+   "name": "hit B4 and roll right (peel weight)",
+   "wp": 0.3567,
+   "make": 0.578
+  },
+  {
+   "name": "raise Y1",
+   "wp": 0.3513,
+   "make": 0.57
+  }
+ ],
+ "c15": [
+  {
+   "name": "tap back B2",
+   "wp": 0.4541,
+   "make": 0.289
+  },
+  {
+   "name": "draw to the button",
+   "wp": 0.4497,
+   "make": 0.141
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.449,
+   "make": 0.125
+  }
+ ],
+ "c16": [
+  {
+   "name": "draw to the button",
+   "wp": 0.4908,
+   "make": 0.141
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.4906,
+   "make": 0.125
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.4903,
+   "make": 0.125
+  }
+ ],
+ "c17": [
+  {
+   "name": "draw to the back eight-foot",
+   "wp": 0.5206,
+   "make": 0.156
+  },
+  {
+   "name": "draw to the back eight-foot",
+   "wp": 0.5059,
+   "make": 0.164
+  },
+  {
+   "name": "tap back Y3",
+   "wp": 0.5032,
+   "make": 0.203
+  }
+ ],
+ "c18": [
+  {
+   "name": "tap back Y3",
+   "wp": 0.8645,
+   "make": 0.344
+  },
+  {
+   "name": "freeze to their Y3",
+   "wp": 0.8643,
+   "make": 0.047
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.864,
+   "make": 0.219
+  }
+ ],
+ "c19": [
+  {
+   "name": "hit Y2 and roll left (control weight)",
+   "wp": 0.5597,
+   "make": 0.438
+  },
+  {
+   "name": "tap back Y2",
+   "wp": 0.5576,
+   "make": 0.273
+  },
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.5569,
+   "make": 0.43
+  }
+ ],
+ "c20": [
+  {
+   "name": "tap back Y2",
+   "wp": 0.3507,
+   "make": 0.414
+  },
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.3484,
+   "make": 0.375
+  },
+  {
+   "name": "hit Y2 and stay (normal weight)",
+   "wp": 0.3476,
+   "make": 0.391
+  }
+ ],
+ "c21": [
+  {
+   "name": "tap back B1",
+   "wp": 0.4669,
+   "make": 0.352
+  },
+  {
+   "name": "tap back B1",
+   "wp": 0.4651,
+   "make": 0.367
+  },
+  {
+   "name": "tap back B4",
+   "wp": 0.4632,
+   "make": 0.18
+  }
+ ],
+ "c22": [
+  {
+   "name": "draw to the right four-foot",
+   "wp": 0.7127,
+   "make": 0.109
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.7092,
+   "make": 0.094
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.7064,
+   "make": 0.086
+  }
+ ],
+ "c23": [
+  {
+   "name": "draw behind B4 to the back eight-foot",
+   "wp": 0.6364,
+   "make": 0.086
+  },
+  {
+   "name": "draw to the back four-foot",
+   "wp": 0.6357,
+   "make": 0.07
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.6353,
+   "make": 0.211
+  }
+ ],
+ "c24": [
+  {
+   "name": "tap back B1",
+   "wp": 0.7472,
+   "make": 0.18
+  },
+  {
+   "name": "tap back B1",
+   "wp": 0.7464,
+   "make": 0.18
+  },
+  {
+   "name": "draw behind Y3 to the back four-foot",
+   "wp": 0.7376,
+   "make": 0.109
+  }
+ ]
+}

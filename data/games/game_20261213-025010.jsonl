@@ -1,0 +1,3 @@
+{"dir": "in", "t": 1797148215.136, "msg": {"type": "hello", "protocol": 1, "unity": "2021.3.6f1", "batchmode": false, "game_started": false}}
+{"dir": "out", "t": 1797148215.136, "msg": {"cmd": "config", "ai_teams": [1], "display_delay": 2.5, "auto_next_end": false, "match_mode": true, "enforce_no_tick": true, "auto_sweep_teams": [], "drill_mode": false}}
+{"dir": "in", "t": 1797148215.16, "msg": {"type": "config_ok", "config": {"ai_teams": [1], "auto_sweep_teams": [], "display_delay": 2.5, "match_mode": true, "auto_next_end": false, "auto_next_end_delay": 3.0, "enforce_no_tick": true}}}

@@ -1,0 +1,26 @@
+{
+ "p1-004": {
+  "attempts": 1,
+  "best_loss": 0.017050978010422102,
+  "history": [
+   {
+    "when": "2026-12-12 03:43",
+    "grade": "Good call",
+    "loss": 0.0171,
+    "call": "centre guard"
+   }
+  ]
+ },
+ "p1-022": {
+  "attempts": 1,
+  "best_loss": 0.03840997310301081,
+  "history": [
+   {
+    "when": "2026-12-12 03:43",
+    "grade": "Inaccuracy",
+    "loss": 0.0384,
+    "call": "raise our B6 to the top twelve-foot"
+   }
+  ]
+ }
+}

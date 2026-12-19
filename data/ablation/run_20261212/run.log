@@ -1,0 +1,165 @@
+0 games done, up to 40 to play in 2.5 h; skill [6, 6, 6], ice [18, 25, 34, 0]
+game g7000
+    g7000 end 1: +3 -> 3-0 (57s, 6 of 16 calls changed by a refinement)
+    g7000 end 2: -1 -> 3-1 (89s, 4 of 16 calls changed by a refinement)
+    g7000 end 3: +3 -> 6-1 (189s, 6 of 16 calls changed by a refinement)
+    g7000 end 4: -2 -> 6-3 (240s, 5 of 16 calls changed by a refinement)
+    g7000 end 5: +1 -> 7-3 (334s, 11 of 16 calls changed by a refinement)
+    g7000 end 6: -1 -> 7-4 (396s, 7 of 16 calls changed by a refinement)
+    g7000 end 7: +3 -> 10-4 (463s, 10 of 16 calls changed by a refinement)
+    g7000 end 8: -1 -> 10-5 (501s, 5 of 16 calls changed by a refinement)
+  -> 10-5 in 501s
+game g7001
+    g7001 end 1: -1 -> 0-1 (42s, 5 of 16 calls changed by a refinement)
+    g7001 end 2: -2 -> 0-3 (80s, 3 of 16 calls changed by a refinement)
+    g7001 end 3: +2 -> 2-3 (135s, 7 of 16 calls changed by a refinement)
+    g7001 end 4: -4 -> 2-7 (188s, 6 of 16 calls changed by a refinement)
+    g7001 end 5: +1 -> 3-7 (220s, 7 of 16 calls changed by a refinement)
+    g7001 end 6: -2 -> 3-9 (252s, 7 of 16 calls changed by a refinement)
+    g7001 end 7: -1 -> 3-10 (321s, 7 of 16 calls changed by a refinement)
+    g7001 end 8: -2 -> 3-12 (361s, 6 of 16 calls changed by a refinement)
+  -> 3-12 in 361s
+game g7002
+    g7002 end 1: -3 -> 0-3 (91s, 8 of 16 calls changed by a refinement)
+    g7002 end 2: +0 -> 0-3 (144s, 6 of 16 calls changed by a refinement)
+    g7002 end 3: -3 -> 0-6 (181s, 5 of 16 calls changed by a refinement)
+    g7002 end 4: -1 -> 0-7 (222s, 5 of 16 calls changed by a refinement)
+    g7002 end 5: -1 -> 0-8 (303s, 8 of 16 calls changed by a refinement)
+    g7002 end 6: +4 -> 4-8 (397s, 5 of 16 calls changed by a refinement)
+    g7002 end 7: -1 -> 4-9 (473s, 5 of 16 calls changed by a refinement)
+    g7002 end 8: -1 -> 4-10 (525s, 6 of 16 calls changed by a refinement)
+  -> 4-10 in 525s
+game g7003
+    g7003 end 1: +1 -> 1-0 (70s, 7 of 16 calls changed by a refinement)
+    g7003 end 2: -1 -> 1-1 (136s, 4 of 16 calls changed by a refinement)
+    g7003 end 3: -1 -> 1-2 (214s, 3 of 16 calls changed by a refinement)
+    g7003 end 4: +1 -> 2-2 (281s, 3 of 16 calls changed by a refinement)
+    g7003 end 5: -4 -> 2-6 (327s, 8 of 16 calls changed by a refinement)
+    g7003 end 6: +2 -> 4-6 (437s, 7 of 16 calls changed by a refinement)
+    g7003 end 7: +1 -> 5-6 (480s, 9 of 16 calls changed by a refinement)
+    g7003 end 8: -3 -> 5-9 (538s, 4 of 16 calls changed by a refinement)
+  -> 5-9 in 538s
+game g7004
+    g7004 end 1: -1 -> 0-1 (58s, 5 of 16 calls changed by a refinement)
+    g7004 end 2: +2 -> 2-1 (120s, 4 of 16 calls changed by a refinement)
+    g7004 end 3: -3 -> 2-4 (192s, 3 of 16 calls changed by a refinement)
+    g7004 end 4: +1 -> 3-4 (277s, 9 of 16 calls changed by a refinement)
+    g7004 end 5: -2 -> 3-6 (354s, 6 of 16 calls changed by a refinement)
+    g7004 end 6: +1 -> 4-6 (401s, 9 of 16 calls changed by a refinement)
+    g7004 end 7: +2 -> 6-6 (441s, 3 of 16 calls changed by a refinement)
+    g7004 end 8: -1 -> 6-7 (494s, 2 of 16 calls changed by a refinement)
+  -> 6-7 in 494s
+game g7005
+    g7005 end 1: -3 -> 0-3 (53s, 5 of 16 calls changed by a refinement)
+    g7005 end 2: +4 -> 4-3 (99s, 7 of 16 calls changed by a refinement)
+    g7005 end 3: -1 -> 4-4 (195s, 9 of 16 calls changed by a refinement)
+/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/multiprocessing/resource_tracker.py:277: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-u8xax8yx', '/mp-asvgd426', '/mp-lw7qa417', '/mp-y2rc1583', '/mp-6lhv5o66'}
+  warnings.warn(
+=== restarted 2026-12-12 14:18 with the fast path, 9 workers, battery pause
+5 games done, up to 7 to play in 3.0 h on the charger; skill [6, 6, 6], ice [18, 25, 34, 0]
+game g7005
+    g7005 end 1: -3 -> 0-3 (38s, 5 of 16 calls changed by a refinement)
+    g7005 end 2: +4 -> 4-3 (68s, 7 of 16 calls changed by a refinement)
+    g7005 end 3: -1 -> 4-4 (139s, 9 of 16 calls changed by a refinement)
+    g7005 end 4: +2 -> 6-4 (193s, 7 of 16 calls changed by a refinement)
+    g7005 end 5: +1 -> 7-4 (263s, 6 of 16 calls changed by a refinement)
+    g7005 end 6: +1 -> 8-4 (330s, 7 of 16 calls changed by a refinement)
+    g7005 end 7: +1 -> 9-4 (401s, 6 of 16 calls changed by a refinement)
+    g7005 end 8: -1 -> 9-5 (432s, 6 of 16 calls changed by a refinement)
+  -> 9-5 in 432s
+game g7006
+    g7006 end 1: -2 -> 0-2 (39s, 4 of 16 calls changed by a refinement)
+    g7006 end 2: -1 -> 0-3 (90s, 4 of 16 calls changed by a refinement)
+    g7006 end 3: +4 -> 4-3 (149s, 8 of 16 calls changed by a refinement)
+    g7006 end 4: -3 -> 4-6 (195s, 6 of 16 calls changed by a refinement)
+    g7006 end 5: +2 -> 6-6 (229s, 4 of 16 calls changed by a refinement)
+    g7006 end 6: +3 -> 9-6 (281s, 5 of 16 calls changed by a refinement)
+    g7006 end 7: +2 -> 11-6 (328s, 5 of 16 calls changed by a refinement)
+    g7006 end 8: +2 -> 13-6 (364s, 3 of 16 calls changed by a refinement)
+  -> 13-6 in 364s
+game g7007
+    g7007 end 1: +1 -> 1-0 (27s, 6 of 16 calls changed by a refinement)
+    g7007 end 2: -3 -> 1-3 (75s, 4 of 16 calls changed by a refinement)
+    g7007 end 3: +1 -> 2-3 (132s, 7 of 16 calls changed by a refinement)
+    g7007 end 4: +1 -> 3-3 (172s, 6 of 16 calls changed by a refinement)
+    g7007 end 5: -1 -> 3-4 (215s, 6 of 16 calls changed by a refinement)
+    g7007 end 6: +1 -> 4-4 (238s, 4 of 16 calls changed by a refinement)
+    g7007 end 7: -1 -> 4-5 (275s, 3 of 16 calls changed by a refinement)
+    g7007 end 8: +3 -> 7-5 (292s, 5 of 16 calls changed by a refinement)
+  -> 7-5 in 292s
+game g7008
+    g7008 end 1: +2 -> 2-0 (39s, 6 of 16 calls changed by a refinement)
+    g7008 end 2: +1 -> 3-0 (65s, 3 of 16 calls changed by a refinement)
+    g7008 end 3: -1 -> 3-1 (152s, 10 of 16 calls changed by a refinement)
+    g7008 end 4: -1 -> 3-2 (224s, 4 of 16 calls changed by a refinement)
+    g7008 end 5: -2 -> 3-4 (268s, 6 of 16 calls changed by a refinement)
+    g7008 end 6: -1 -> 3-5 (324s, 6 of 16 calls changed by a refinement)
+    g7008 end 7: -2 -> 3-7 (361s, 5 of 16 calls changed by a refinement)
+    g7008 end 8: +3 -> 6-7 (385s, 8 of 16 calls changed by a refinement)
+  -> 6-7 in 385s
+game g7009
+    g7009 end 1: -1 -> 0-1 (41s, 4 of 16 calls changed by a refinement)
+    g7009 end 2: +1 -> 1-1 (80s, 6 of 16 calls changed by a refinement)
+    g7009 end 3: +2 -> 3-1 (122s, 7 of 16 calls changed by a refinement)
+    g7009 end 4: -2 -> 3-3 (182s, 6 of 16 calls changed by a refinement)
+    g7009 end 5: -2 -> 3-5 (244s, 6 of 16 calls changed by a refinement)
+    g7009 end 6: +2 -> 5-5 (281s, 3 of 16 calls changed by a refinement)
+    g7009 end 7: +1 -> 6-5 (317s, 6 of 16 calls changed by a refinement)
+    g7009 end 8: +3 -> 9-5 (361s, 6 of 16 calls changed by a refinement)
+  -> 9-5 in 361s
+game g7010
+    g7010 end 1: +1 -> 1-0 (35s, 6 of 16 calls changed by a refinement)
+    g7010 end 2: +1 -> 2-0 (110s, 8 of 16 calls changed by a refinement)
+    g7010 end 3: +2 -> 4-0 (145s, 3 of 16 calls changed by a refinement)
+    g7010 end 4: -1 -> 4-1 (218s, 7 of 16 calls changed by a refinement)
+    g7010 end 5: +3 -> 7-1 (236s, 4 of 16 calls changed by a refinement)
+    g7010 end 6: -3 -> 7-4 (330s, 11 of 16 calls changed by a refinement)
+    g7010 end 7: +4 -> 11-4 (394s, 7 of 16 calls changed by a refinement)
+    g7010 end 8: -1 -> 11-5 (431s, 5 of 16 calls changed by a refinement)
+  -> 11-5 in 431s
+game g7011
+    g7011 end 1: -1 -> 0-1 (16s, 2 of 16 calls changed by a refinement)
+    g7011 end 2: +1 -> 1-1 (53s, 5 of 16 calls changed by a refinement)
+    g7011 end 3: +3 -> 4-1 (114s, 6 of 16 calls changed by a refinement)
+    g7011 end 4: +2 -> 6-1 (179s, 10 of 16 calls changed by a refinement)
+    g7011 end 5: +2 -> 8-1 (245s, 8 of 16 calls changed by a refinement)
+    g7011 end 6: -3 -> 8-4 (262s, 6 of 16 calls changed by a refinement)
+    g7011 end 7: -1 -> 8-5 (297s, 3 of 16 calls changed by a refinement)
+    g7011 end 8: +3 -> 11-5 (338s, 5 of 16 calls changed by a refinement)
+  -> 11-5 in 338s
+# Per-decision test of the 2026-12-12 refinements (run_20261212)
+
+The live AI played itself in the physics replica (`engine/ablation.py`). At every decision the same position was also searched with the refinements off, and with each one switched on alone. Whenever that changed the call, every call picked was scored again on 1024 new throws, the same throws for each; on stones 13–15 the rescoring allows for the opponent's best reply, searched with 4× the throws of the live lookahead and a stronger reply search. Win chance for the team throwing, in percentage points; positive means the refinement helps.
+
+Skill [6, 6, 6] for both teams, ice [18, 25, 34, 0]. 12 games, 1536 decisions (started 2026-12-12 14:18).
+
+| Refinement | Calls it changed | Gain when it changed (95% range) | Per team per game (95% range) | Verdict |
+|---|---|---|---|---|
+| Miss side | 161 of 1536 (10%) | +0.22 (+0.18 to +0.27) | +1.5 (+1.1 to +1.9) | helps |
+| Reply lookahead (stones 13–15) | 114 of 288 (40%) | +0.04 (-0.04 to +0.12) | +0.2 (-0.2 to +0.6) | too close to call |
+| Near-tie rule | 360 of 1536 (23%) | -0.15 (-0.19 to -0.12) | -2.3 (-2.9 to -1.7) | costs |
+| All three (the live AI) | 491 of 1536 (32%) | -0.00 (-0.02 to +0.02) | -0.1 (-0.5 to +0.4) | too close to call |
+
+Per team per game: the rescored gains summed over one team's decisions in a game, which is, to first order, how much the refinement changes that team's chance of winning the game. The ranges come from resampling whole games.
+
+## What the search thought at the time
+
+The search's own value of each change (what the coach's cards show), next to the rescoring, over the same changed calls. A search that picks the best of several noisy estimates is flattered by its own noise, so the rescoring is usually lower.
+
+| Refinement | Search said, when it changed the call | Rescoring found |
+|---|---|---|
+| Miss side | +0.28 | +0.22 |
+| Reply lookahead (stones 13–15) | +0.57 | +0.04 |
+| Near-tie rule | -0.14 | -0.15 |
+
+## By stone
+
+Gain when it changed, in points of win chance (calls changed).
+
+| Refinement | Stones 1–6 | Stones 7–12 | Stones 13–15 | Stone 16 |
+|---|---|---|---|---|
+| Miss side | +0.08 (43) | +0.15 (71) | +0.32 (39) | +1.20 (8) |
+| Reply lookahead (stones 13–15) | – | – | +0.04 (114) | – |
+| Near-tie rule | -0.08 (116) | -0.17 (159) | -0.21 (69) | -0.18 (16) |
+| All three (the live AI) | -0.05 (139) | -0.09 (192) | +0.12 (141) | +0.35 (19) |
+

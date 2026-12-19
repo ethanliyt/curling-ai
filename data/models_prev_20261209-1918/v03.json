@@ -1,0 +1,11 @@
+{
+ "stage": 3,
+ "files": 40,
+ "samples": 40000,
+ "epochs": 46,
+ "val_ce": 1.7417,
+ "target_entropy": 1.739,
+ "score_mae": 0.0412,
+ "wp_mae": 0.0034,
+ "seconds": 36.1
+}

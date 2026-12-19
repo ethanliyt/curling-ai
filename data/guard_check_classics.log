@@ -1,0 +1,29 @@
+skill [6, 6, 6], ice [18, 25, 34, 0], depth 0, 48 trajectories
+
+c03 Build the centre without hammer (stone 3) (textbook: build the centre; deeper value after 4 stones)
+  AI's call          draw to the button                           one-shot  56.8%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  56.4%  (-0.4 vs the AI's call)
+  best come around   come around Y1 to the top twelve-foot        one-shot  56.7%  (-0.2 vs the AI's call)
+  AI's call          one-shot  56.9%  deep  57.1% ±0.4  depth effect +0.2 ±0.3
+  best centre guard  one-shot  56.3%  deep  56.0% ±0.4  depth effect -0.3 ±0.3  | vs the AI's call: one-shot -0.6, deep -1.0 ±0.5
+  best come around   one-shot  56.6%  deep  56.6% ±0.4  depth effect -0.1 ±0.3  | vs the AI's call: one-shot -0.2, deep -0.5 ±0.4
+
+c11 Must steal: stack the centre (stone 3) (textbook: stack a second centre guard; deeper value after 4 stones)
+  AI's call          draw to the button                           one-shot  31.3%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  29.8%  (-1.4 vs the AI's call)
+  AI's call          one-shot  31.3%  deep  30.9% ±0.8  depth effect -0.5 ±0.8
+  best centre guard  one-shot  29.6%  deep  29.5% ±0.7  depth effect -0.1 ±0.7  | vs the AI's call: one-shot -1.8, deep -1.3 ±0.8
+
+c20 Come around for shot (stone 8) (textbook: come around your own centre guard; deeper value after 4 stones)
+  AI's call          tap back Y2                                  one-shot  35.1%  (+0.0 vs the AI's call)
+  best come around   come around B1 to the top eight-foot         one-shot  33.2%  (-1.9 vs the AI's call)
+  AI's call          one-shot  34.8%  deep  36.4% ±0.8  depth effect +1.6 ±0.6
+  best come around   one-shot  33.0%  deep  32.7% ±0.6  depth effect -0.3 ±0.6  | vs the AI's call: one-shot -1.8, deep -3.7 ±0.8
+
+c23 Guard your shot stone (stone 14) (textbook: guard your shot stone; deeper value after 3 stones, scored exactly at the end of the end)
+  AI's call          draw to the top four-foot                    one-shot  64.1%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  61.0%  (-3.1 vs the AI's call)
+  AI's call          one-shot  64.0%  deep  63.8% ±2.0  depth effect -0.2 ±1.9
+  best centre guard  one-shot  60.5%  deep  65.1% ±1.6  depth effect +4.6 ±1.6  | vs the AI's call: one-shot -3.5, deep +1.3 ±2.0
+
+wrote data/guard_check_classics.json

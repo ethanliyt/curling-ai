@@ -1,0 +1,7 @@
+{"dir": "in", "t": 1796785594.314, "msg": {"type": "hello", "protocol": 1, "unity": "2021.3.6f1", "batchmode": false, "game_started": false}}
+{"dir": "out", "t": 1796785594.314, "msg": {"cmd": "config", "ai_teams": [1], "display_delay": 2.0, "auto_next_end": true, "match_mode": true, "enforce_no_tick": true}}
+{"dir": "out", "t": 1796785594.314, "msg": {"cmd": "start_game", "skills": [[4, 4, 4], [4, 4, 4]], "scenario": "Positions B;A"}}
+{"dir": "out", "t": 1796785594.314, "msg": {"cmd": "timescale", "value": 2.0}}
+{"dir": "in", "t": 1796785594.323, "msg": {"type": "config_ok", "config": {"ai_teams": [1], "auto_sweep_teams": [], "display_delay": 2.0, "match_mode": true, "auto_next_end": true, "auto_next_end_delay": 3.0, "enforce_no_tick": true}}}
+{"dir": "in", "t": 1796785594.332, "msg": {"type": "error", "msg": "start_game failed: Exception has been thrown by the target of an invocation."}}
+{"dir": "out", "t": 1796785714.34, "msg": {"cmd": "quit"}}

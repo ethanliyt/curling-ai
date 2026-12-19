@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# numba compile cache
+*.nbc
+*.nbi
+
+# macOS
+.DS_Store
+
+# Build outputs: regenerate with tools/build_app.sh
+build/
+bridge/obj/
+bridge/bin/
+tools/patcher/obj/
+tools/patcher/bin/
+
+# Third-party game files and decompiled game code: not ours to upload
+game/
+tools/decompiled/
+
+# Secrets
+.env
+.env.*

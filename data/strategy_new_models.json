@@ -1,0 +1,410 @@
+{
+ "c01": [
+  {
+   "name": "medium centre guard",
+   "wp": 0.4182,
+   "make": 0.773
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.4181,
+   "make": 0.773
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.4178,
+   "make": 0.688
+  }
+ ],
+ "c02": [
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5833,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5832,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5831,
+   "make": 0.68
+  }
+ ],
+ "c03": [
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5665,
+   "make": 0.672
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5663,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5657,
+   "make": 0.375
+  }
+ ],
+ "c04": [
+  {
+   "name": "come around Y2 to the top eight-foot",
+   "wp": 0.5907,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5905,
+   "make": 0.68
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5903,
+   "make": 0.688
+  }
+ ],
+ "c05": [
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.9482,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.9481,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.948,
+   "make": 0.688
+  }
+ ],
+ "c06": [
+  {
+   "name": "medium centre guard",
+   "wp": 0.1612,
+   "make": 0.773
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.1611,
+   "make": 0.773
+  },
+  {
+   "name": "tight centre guard",
+   "wp": 0.161,
+   "make": 0.797
+  }
+ ],
+ "c07": [
+  {
+   "name": "tap back Y2",
+   "wp": 0.9141,
+   "make": 0.336
+  },
+  {
+   "name": "tap back Y2",
+   "wp": 0.9141,
+   "make": 0.609
+  },
+  {
+   "name": "hit Y2 and roll behind B5 (normal weight)",
+   "wp": 0.875,
+   "make": 0.328
+  }
+ ],
+ "c08": [
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.9942,
+   "make": 0.914
+  },
+  {
+   "name": "freeze to our B3",
+   "wp": 0.9884,
+   "make": 0.289
+  },
+  {
+   "name": "draw behind Y2 to the back four-foot",
+   "wp": 0.9133,
+   "make": 0.898
+  }
+ ],
+ "c09": [
+  {
+   "name": "tap back B1",
+   "wp": 0.4715,
+   "make": 0.359
+  },
+  {
+   "name": "peel the guard B4",
+   "wp": 0.4675,
+   "make": 0.766
+  },
+  {
+   "name": "peel the guard B4",
+   "wp": 0.4653,
+   "make": 0.719
+  }
+ ],
+ "c10": [
+  {
+   "name": "medium centre guard",
+   "wp": 0.0994,
+   "make": 0.688
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.0994,
+   "make": 0.773
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.0994,
+   "make": 0.695
+  }
+ ],
+ "c11": [
+  {
+   "name": "long centre guard",
+   "wp": 0.11,
+   "make": 0.664
+  },
+  {
+   "name": "long centre guard",
+   "wp": 0.11,
+   "make": 0.656
+  },
+  {
+   "name": "medium centre guard",
+   "wp": 0.1093,
+   "make": 0.844
+  }
+ ],
+ "c12": [
+  {
+   "name": "hit B5 and roll behind B2 (control weight)",
+   "wp": 0.3811,
+   "make": 0.531
+  },
+  {
+   "name": "hit B5 and roll behind B2 (control weight)",
+   "wp": 0.381,
+   "make": 0.547
+  },
+  {
+   "name": "hit B5 and roll right (control weight)",
+   "wp": 0.3782,
+   "make": 0.992
+  }
+ ],
+ "c13": [
+  {
+   "name": "hit Y2 and stay (normal weight)",
+   "wp": 0.4321,
+   "make": 1.0
+  },
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.4318,
+   "make": 1.0
+  },
+  {
+   "name": "hit Y2 and roll behind B4 (peel weight)",
+   "wp": 0.431,
+   "make": 0.25
+  }
+ ],
+ "c14": [
+  {
+   "name": "double: B2 and B4 (control weight)",
+   "wp": 0.3564,
+   "make": 0.281
+  },
+  {
+   "name": "double: B2 and B4 (normal weight)",
+   "wp": 0.3559,
+   "make": 0.383
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.3474,
+   "make": 0.734
+  }
+ ],
+ "c15": [
+  {
+   "name": "double: B2 and B5 (peel weight)",
+   "wp": 0.4148,
+   "make": 0.484
+  },
+  {
+   "name": "hit B5 and roll left (peel weight)",
+   "wp": 0.4129,
+   "make": 0.945
+  },
+  {
+   "name": "hit B5 and roll left (peel weight)",
+   "wp": 0.4126,
+   "make": 0.953
+  }
+ ],
+ "c16": [
+  {
+   "name": "tight centre guard",
+   "wp": 0.4236,
+   "make": 0.789
+  },
+  {
+   "name": "tight centre guard",
+   "wp": 0.4235,
+   "make": 0.789
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.423,
+   "make": 0.273
+  }
+ ],
+ "c17": [
+  {
+   "name": "hit Y3 and roll right (control weight)",
+   "wp": 0.6179,
+   "make": 0.875
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.5983,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.5983,
+   "make": 0.688
+  }
+ ],
+ "c18": [
+  {
+   "name": "runback double: Y1 onto Y2 (peel weight)",
+   "wp": 0.9828,
+   "make": 0.688
+  },
+  {
+   "name": "peel the guard Y1",
+   "wp": 0.9825,
+   "make": 1.0
+  },
+  {
+   "name": "peel the guard Y1",
+   "wp": 0.9824,
+   "make": 0.984
+  }
+ ],
+ "c19": [
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.7462,
+   "make": 0.984
+  },
+  {
+   "name": "hit Y2 and stay (normal weight)",
+   "wp": 0.7453,
+   "make": 0.984
+  },
+  {
+   "name": "hit Y2 and stay (control weight)",
+   "wp": 0.7451,
+   "make": 0.992
+  }
+ ],
+ "c20": [
+  {
+   "name": "tap back Y2",
+   "wp": 0.3037,
+   "make": 0.453
+  },
+  {
+   "name": "hit Y4 and roll left (peel weight)",
+   "wp": 0.3031,
+   "make": 1.0
+  },
+  {
+   "name": "double: Y2 and Y4 (peel weight)",
+   "wp": 0.3029,
+   "make": 0.258
+  }
+ ],
+ "c21": [
+  {
+   "name": "hit B1 and stay (normal weight)",
+   "wp": 0.3997,
+   "make": 0.984
+  },
+  {
+   "name": "hit B1 and stay (control weight)",
+   "wp": 0.3993,
+   "make": 0.93
+  },
+  {
+   "name": "hit B1 and stay (peel weight)",
+   "wp": 0.399,
+   "make": 1.0
+  }
+ ],
+ "c22": [
+  {
+   "name": "draw to the top four-foot",
+   "wp": 0.8566,
+   "make": 0.688
+  },
+  {
+   "name": "draw to the right four-foot",
+   "wp": 0.8517,
+   "make": 0.68
+  },
+  {
+   "name": "draw to the top eight-foot",
+   "wp": 0.8358,
+   "make": 0.664
+  }
+ ],
+ "c23": [
+  {
+   "name": "hit Y5 and roll right (peel weight)",
+   "wp": 0.7277,
+   "make": 1.0
+  },
+  {
+   "name": "hit Y5 and roll right (peel weight)",
+   "wp": 0.7213,
+   "make": 0.992
+  },
+  {
+   "name": "tap back Y2",
+   "wp": 0.7174,
+   "make": 0.172
+  }
+ ],
+ "c24": [
+  {
+   "name": "tap back B1",
+   "wp": 0.806,
+   "make": 0.281
+  },
+  {
+   "name": "hit B1 and roll right (control weight)",
+   "wp": 0.8017,
+   "make": 0.969
+  },
+  {
+   "name": "tap back B1",
+   "wp": 0.8008,
+   "make": 0.477
+  }
+ ]
+}

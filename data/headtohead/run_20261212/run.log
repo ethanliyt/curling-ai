@@ -1,0 +1,1381 @@
+0 games done, 132 to play; skill [6, 6, 6], ice [18, 25, 34, 0]
+game old-000-0 (new vs models): Yellow new, Blue models
+    old-000-0 end 1: +1 -> 1-0 (15s)
+    old-000-0 end 2: +2 -> 3-0 (26s)
+    old-000-0 end 3: +1 -> 4-0 (43s)
+    old-000-0 end 4: +1 -> 5-0 (53s)
+    old-000-0 end 5: -1 -> 5-1 (63s)
+    old-000-0 end 6: +3 -> 8-1 (77s)
+    old-000-0 end 7: +1 -> 9-1 (91s)
+    old-000-0 end 8: -1 -> 9-2 (103s)
+  -> 9-2 in 103s
+game old-000-1 (new vs models): Yellow models, Blue new
+    old-000-1 end 1: +1 -> 1-0 (12s)
+    old-000-1 end 2: +1 -> 2-0 (22s)
+    old-000-1 end 3: +1 -> 3-0 (38s)
+    old-000-1 end 4: -3 -> 3-3 (49s)
+    old-000-1 end 5: +3 -> 6-3 (61s)
+    old-000-1 end 6: -1 -> 6-4 (77s)
+    old-000-1 end 7: -3 -> 6-7 (99s)
+    old-000-1 end 8: +2 -> 8-7 (108s)
+  -> 8-7 in 108s
+game self-000 (new vs new): Yellow new, Blue new
+    self-000 end 1: +1 -> 1-0 (16s)
+    self-000 end 2: -1 -> 1-1 (28s)
+    self-000 end 3: -1 -> 1-2 (43s)
+    self-000 end 4: +1 -> 2-2 (73s)
+    self-000 end 5: -3 -> 2-5 (83s)
+    self-000 end 6: +2 -> 4-5 (95s)
+    self-000 end 7: +1 -> 5-5 (115s)
+    self-000 end 8: +2 -> 7-5 (135s)
+  -> 7-5 in 135s
+game v1-000-0 (new vs v1): Yellow new, Blue v1
+    v1-000-0 end 1: +2 -> 2-0 (51s)
+    v1-000-0 end 2: +1 -> 3-0 (108s)
+    v1-000-0 end 3: +4 -> 7-0 (153s)
+    v1-000-0 end 4: +1 -> 8-0 (197s)
+    v1-000-0 end 5: +2 -> 10-0 (231s)
+    v1-000-0 end 6: +1 -> 11-0 (269s)
+    v1-000-0 end 7: +2 -> 13-0 (309s)
+    v1-000-0 end 8: -4 -> 13-4 (345s)
+  -> 13-4 in 345s
+game v1-000-1 (new vs v1): Yellow v1, Blue new
+    v1-000-1 end 1: +1 -> 1-0 (39s)
+    v1-000-1 end 2: +1 -> 2-0 (66s)
+    v1-000-1 end 3: +2 -> 4-0 (100s)
+    v1-000-1 end 4: +1 -> 5-0 (133s)
+    v1-000-1 end 5: -1 -> 5-1 (163s)
+    v1-000-1 end 6: +1 -> 6-1 (230s)
+    v1-000-1 end 7: -4 -> 6-5 (262s)
+    v1-000-1 end 8: -2 -> 6-7 (302s)
+  -> 6-7 in 302s
+game old-001-0 (new vs models): Yellow new, Blue models
+    old-001-0 end 1: +4 -> 4-0 (18s)
+    old-001-0 end 2: +2 -> 6-0 (32s)
+    old-001-0 end 3: +1 -> 7-0 (44s)
+    old-001-0 end 4: -2 -> 7-2 (57s)
+    old-001-0 end 5: +3 -> 10-2 (65s)
+    old-001-0 end 6: -2 -> 10-4 (85s)
+    old-001-0 end 7: +4 -> 14-4 (91s)
+    old-001-0 end 8: -1 -> 14-5 (106s)
+  -> 14-5 in 106s
+game old-001-1 (new vs models): Yellow models, Blue new
+    old-001-1 end 1: -2 -> 0-2 (14s)
+    old-001-1 end 2: +2 -> 2-2 (29s)
+    old-001-1 end 3: -1 -> 2-3 (43s)
+    old-001-1 end 4: -1 -> 2-4 (51s)
+    old-001-1 end 5: +1 -> 3-4 (63s)
+    old-001-1 end 6: -1 -> 3-5 (78s)
+    old-001-1 end 7: -1 -> 3-6 (92s)
+    old-001-1 end 8: -1 -> 3-7 (105s)
+  -> 3-7 in 105s
+game self-001 (new vs new): Yellow new, Blue new
+    self-001 end 1: -1 -> 0-1 (14s)
+    self-001 end 2: +1 -> 1-1 (36s)
+    self-001 end 3: +3 -> 4-1 (55s)
+    self-001 end 4: -4 -> 4-5 (77s)
+    self-001 end 5: +3 -> 7-5 (96s)
+    self-001 end 6: +2 -> 9-5 (112s)
+    self-001 end 7: -1 -> 9-6 (136s)
+    self-001 end 8: +1 -> 10-6 (157s)
+  -> 10-6 in 156s
+game v1-001-0 (new vs v1): Yellow new, Blue v1
+    v1-001-0 end 1: -2 -> 0-2 (41s)
+    v1-001-0 end 2: +3 -> 3-2 (72s)
+    v1-001-0 end 3: -2 -> 3-4 (136s)
+    v1-001-0 end 4: -1 -> 3-5 (166s)
+    v1-001-0 end 5: -1 -> 3-6 (210s)
+    v1-001-0 end 6: +2 -> 5-6 (261s)
+    v1-001-0 end 7: -2 -> 5-8 (302s)
+    v1-001-0 end 8: +3 -> 8-8 (341s)
+    v1-001-0 end 9: +2 -> 10-8 (378s)
+  -> 10-8 in 378s
+game v1-001-1 (new vs v1): Yellow v1, Blue new
+    v1-001-1 end 1: -3 -> 0-3 (23s)
+    v1-001-1 end 2: +1 -> 1-3 (64s)
+    v1-001-1 end 3: +1 -> 2-3 (102s)
+    v1-001-1 end 4: -1 -> 2-4 (127s)
+    v1-001-1 end 5: -2 -> 2-6 (177s)
+    v1-001-1 end 6: -3 -> 2-9 (221s)
+    v1-001-1 end 7: +2 -> 4-9 (265s)
+    v1-001-1 end 8: +1 -> 5-9 (294s)
+  -> 5-9 in 294s
+game old-002-0 (new vs models): Yellow new, Blue models
+    old-002-0 end 1: -2 -> 0-2 (15s)
+    old-002-0 end 2: +1 -> 1-2 (26s)
+    old-002-0 end 3: -1 -> 1-3 (34s)
+    old-002-0 end 4: -1 -> 1-4 (45s)
+    old-002-0 end 5: -1 -> 1-5 (51s)
+    old-002-0 end 6: +1 -> 2-5 (60s)
+    old-002-0 end 7: -1 -> 2-6 (76s)
+    old-002-0 end 8: -1 -> 2-7 (86s)
+  -> 2-7 in 86s
+game old-002-1 (new vs models): Yellow models, Blue new
+    old-002-1 end 1: +1 -> 1-0 (13s)
+    old-002-1 end 2: +3 -> 4-0 (23s)
+    old-002-1 end 3: -1 -> 4-1 (34s)
+    old-002-1 end 4: -1 -> 4-2 (49s)
+    old-002-1 end 5: -2 -> 4-4 (65s)
+    old-002-1 end 6: +2 -> 6-4 (81s)
+    old-002-1 end 7: -5 -> 6-9 (92s)
+    old-002-1 end 8: +1 -> 7-9 (103s)
+  -> 7-9 in 103s
+game self-002 (new vs new): Yellow new, Blue new
+    self-002 end 1: -2 -> 0-2 (21s)
+    self-002 end 2: +1 -> 1-2 (31s)
+    self-002 end 3: +1 -> 2-2 (46s)
+    self-002 end 4: +1 -> 3-2 (61s)
+    self-002 end 5: -2 -> 3-4 (81s)
+    self-002 end 6: +4 -> 7-4 (97s)
+    self-002 end 7: -3 -> 7-7 (110s)
+    self-002 end 8: +1 -> 8-7 (134s)
+  -> 8-7 in 134s
+game v1-002-0 (new vs v1): Yellow new, Blue v1
+    v1-002-0 end 1: +1 -> 1-0 (35s)
+    v1-002-0 end 2: +1 -> 2-0 (79s)
+    v1-002-0 end 3: +1 -> 3-0 (123s)
+    v1-002-0 end 4: +2 -> 5-0 (166s)
+    v1-002-0 end 5: +1 -> 6-0 (204s)
+    v1-002-0 end 6: +3 -> 9-0 (239s)
+    v1-002-0 end 7: +1 -> 10-0 (271s)
+    v1-002-0 end 8: +1 -> 11-0 (314s)
+  -> 11-0 in 314s
+game v1-002-1 (new vs v1): Yellow v1, Blue new
+    v1-002-1 end 1: +1 -> 1-0 (40s)
+    v1-002-1 end 2: -4 -> 1-4 (85s)
+    v1-002-1 end 3: +2 -> 3-4 (125s)
+    v1-002-1 end 4: +2 -> 5-4 (170s)
+    v1-002-1 end 5: -3 -> 5-7 (201s)
+    v1-002-1 end 6: -1 -> 5-8 (247s)
+    v1-002-1 end 7: -1 -> 5-9 (285s)
+    v1-002-1 end 8: +1 -> 6-9 (323s)
+  -> 6-9 in 322s
+game old-003-0 (new vs models): Yellow new, Blue models
+    old-003-0 end 1: +2 -> 2-0 (18s)
+    old-003-0 end 2: -2 -> 2-2 (35s)
+    old-003-0 end 3: -1 -> 2-3 (43s)
+    old-003-0 end 4: -2 -> 2-5 (59s)
+    old-003-0 end 5: -1 -> 2-6 (67s)
+    old-003-0 end 6: -1 -> 2-7 (78s)
+    old-003-0 end 7: -1 -> 2-8 (86s)
+    old-003-0 end 8: +4 -> 6-8 (94s)
+  -> 6-8 in 94s
+game old-003-1 (new vs models): Yellow models, Blue new
+    old-003-1 end 1: +2 -> 2-0 (12s)
+    old-003-1 end 2: +2 -> 4-0 (22s)
+    old-003-1 end 3: +1 -> 5-0 (34s)
+    old-003-1 end 4: +1 -> 6-0 (45s)
+    old-003-1 end 5: -2 -> 6-2 (54s)
+    old-003-1 end 6: -1 -> 6-3 (64s)
+    old-003-1 end 7: +2 -> 8-3 (80s)
+    old-003-1 end 8: -5 -> 8-8 (90s)
+    old-003-1 end 9: +2 -> 10-8 (107s)
+  -> 10-8 in 107s
+game self-003 (new vs new): Yellow new, Blue new
+    self-003 end 1: +2 -> 2-0 (19s)
+    self-003 end 2: +4 -> 6-0 (34s)
+    self-003 end 3: +1 -> 7-0 (52s)
+    self-003 end 4: -3 -> 7-3 (60s)
+    self-003 end 5: +1 -> 8-3 (83s)
+    self-003 end 6: +1 -> 9-3 (97s)
+    self-003 end 7: +1 -> 10-3 (109s)
+    self-003 end 8: -4 -> 10-7 (132s)
+  -> 10-7 in 132s
+game v1-003-0 (new vs v1): Yellow new, Blue v1
+    v1-003-0 end 1: -2 -> 0-2 (54s)
+    v1-003-0 end 2: -1 -> 0-3 (82s)
+    v1-003-0 end 3: +1 -> 1-3 (104s)
+    v1-003-0 end 4: -2 -> 1-5 (149s)
+    v1-003-0 end 5: +2 -> 3-5 (172s)
+    v1-003-0 end 6: -3 -> 3-8 (204s)
+    v1-003-0 end 7: -1 -> 3-9 (233s)
+    v1-003-0 end 8: +2 -> 5-9 (287s)
+  -> 5-9 in 287s
+game v1-003-1 (new vs v1): Yellow v1, Blue new
+    v1-003-1 end 1: -1 -> 0-1 (31s)
+    v1-003-1 end 2: -1 -> 0-2 (79s)
+    v1-003-1 end 3: -1 -> 0-3 (109s)
+    v1-003-1 end 4: -1 -> 0-4 (158s)
+    v1-003-1 end 5: -1 -> 0-5 (204s)
+    v1-003-1 end 6: -2 -> 0-7 (239s)
+    v1-003-1 end 7: -1 -> 0-8 (275s)
+    v1-003-1 end 8: +1 -> 1-8 (317s)
+  -> 1-8 in 316s
+game old-004-0 (new vs models): Yellow new, Blue models
+    old-004-0 end 1: -2 -> 0-2 (17s)
+    old-004-0 end 2: +2 -> 2-2 (32s)
+    old-004-0 end 3: -1 -> 2-3 (40s)
+    old-004-0 end 4: +2 -> 4-3 (53s)
+    old-004-0 end 5: -1 -> 4-4 (72s)
+    old-004-0 end 6: -2 -> 4-6 (78s)
+    old-004-0 end 7: -1 -> 4-7 (89s)
+    old-004-0 end 8: +2 -> 6-7 (94s)
+  -> 6-7 in 94s
+game old-004-1 (new vs models): Yellow models, Blue new
+    old-004-1 end 1: -1 -> 0-1 (10s)
+    old-004-1 end 2: +4 -> 4-1 (30s)
+    old-004-1 end 3: +3 -> 7-1 (36s)
+    old-004-1 end 4: +1 -> 8-1 (44s)
+    old-004-1 end 5: +2 -> 10-1 (58s)
+    old-004-1 end 6: +2 -> 12-1 (68s)
+    old-004-1 end 7: +1 -> 13-1 (76s)
+    old-004-1 end 8: +1 -> 14-1 (82s)
+  -> 14-1 in 82s
+game self-004 (new vs new): Yellow new, Blue new
+    self-004 end 1: +1 -> 1-0 (22s)
+    self-004 end 2: -6 -> 1-6 (35s)
+    self-004 end 3: +3 -> 4-6 (50s)
+    self-004 end 4: +1 -> 5-6 (63s)
+    self-004 end 5: +1 -> 6-6 (77s)
+    self-004 end 6: -1 -> 6-7 (87s)
+    self-004 end 7: +1 -> 7-7 (107s)
+    self-004 end 8: -1 -> 7-8 (117s)
+  -> 7-8 in 117s
+game v1-004-0 (new vs v1): Yellow new, Blue v1
+    v1-004-0 end 1: +2 -> 2-0 (35s)
+    v1-004-0 end 2: -3 -> 2-3 (73s)
+    v1-004-0 end 3: -1 -> 2-4 (107s)
+    v1-004-0 end 4: +1 -> 3-4 (136s)
+    v1-004-0 end 5: -2 -> 3-6 (175s)
+    v1-004-0 end 6: -3 -> 3-9 (228s)
+    v1-004-0 end 7: -1 -> 3-10 (258s)
+    v1-004-0 end 8: +4 -> 7-10 (285s)
+  -> 7-10 in 285s
+game v1-004-1 (new vs v1): Yellow v1, Blue new
+    v1-004-1 end 1: +4 -> 4-0 (26s)
+    v1-004-1 end 2: -2 -> 4-2 (71s)
+    v1-004-1 end 3: +2 -> 6-2 (104s)
+    v1-004-1 end 4: -4 -> 6-6 (149s)
+    v1-004-1 end 5: +2 -> 8-6 (181s)
+    v1-004-1 end 6: -1 -> 8-7 (211s)
+    v1-004-1 end 7: -2 -> 8-9 (238s)
+    v1-004-1 end 8: -1 -> 8-10 (268s)
+  -> 8-10 in 268s
+game old-005-0 (new vs models): Yellow new, Blue models
+    old-005-0 end 1: -2 -> 0-2 (13s)
+    old-005-0 end 2: +1 -> 1-2 (21s)
+    old-005-0 end 3: +1 -> 2-2 (33s)
+    old-005-0 end 4: -3 -> 2-5 (49s)
+    old-005-0 end 5: +2 -> 4-5 (61s)
+    old-005-0 end 6: -2 -> 4-7 (69s)
+    old-005-0 end 7: -1 -> 4-8 (83s)
+    old-005-0 end 8: +2 -> 6-8 (98s)
+  -> 6-8 in 98s
+game old-005-1 (new vs models): Yellow models, Blue new
+    old-005-1 end 1: +2 -> 2-0 (16s)
+    old-005-1 end 2: -1 -> 2-1 (24s)
+    old-005-1 end 3: -1 -> 2-2 (36s)
+    old-005-1 end 4: +3 -> 5-2 (52s)
+    old-005-1 end 5: -4 -> 5-6 (63s)
+    old-005-1 end 6: -4 -> 5-10 (78s)
+    old-005-1 end 7: -2 -> 5-12 (90s)
+    old-005-1 end 8: -2 -> 5-14 (102s)
+  -> 5-14 in 102s
+game self-005 (new vs new): Yellow new, Blue new
+    self-005 end 1: -1 -> 0-1 (20s)
+    self-005 end 2: -1 -> 0-2 (31s)
+    self-005 end 3: -1 -> 0-3 (58s)
+    self-005 end 4: +4 -> 4-3 (74s)
+    self-005 end 5: -5 -> 4-8 (93s)
+    self-005 end 6: +1 -> 5-8 (105s)
+    self-005 end 7: -2 -> 5-10 (128s)
+    self-005 end 8: +2 -> 7-10 (148s)
+  -> 7-10 in 148s
+game v1-005-0 (new vs v1): Yellow new, Blue v1
+    v1-005-0 end 1: -2 -> 0-2 (52s)
+    v1-005-0 end 2: +6 -> 6-2 (104s)
+    v1-005-0 end 3: +1 -> 7-2 (138s)
+    v1-005-0 end 4: -1 -> 7-3 (180s)
+    v1-005-0 end 5: +2 -> 9-3 (206s)
+    v1-005-0 end 6: +1 -> 10-3 (244s)
+    v1-005-0 end 7: +1 -> 11-3 (288s)
+    v1-005-0 end 8: +1 -> 12-3 (322s)
+  -> 12-3 in 322s
+game v1-005-1 (new vs v1): Yellow v1, Blue new
+    v1-005-1 end 1: -1 -> 0-1 (40s)
+    v1-005-1 end 2: +1 -> 1-1 (78s)
+    v1-005-1 end 3: +1 -> 2-1 (117s)
+    v1-005-1 end 4: +2 -> 4-1 (149s)
+    v1-005-1 end 5: -3 -> 4-4 (174s)
+    v1-005-1 end 6: +2 -> 6-4 (205s)
+    v1-005-1 end 7: +5 -> 11-4 (239s)
+    v1-005-1 end 8: +3 -> 14-4 (268s)
+  -> 14-4 in 268s
+game old-006-0 (new vs models): Yellow new, Blue models
+    old-006-0 end 1: +1 -> 1-0 (12s)
+    old-006-0 end 2: -2 -> 1-2 (24s)
+    old-006-0 end 3: -1 -> 1-3 (32s)
+    old-006-0 end 4: -2 -> 1-5 (45s)
+    old-006-0 end 5: -1 -> 1-6 (55s)
+    old-006-0 end 6: +1 -> 2-6 (65s)
+    old-006-0 end 7: +1 -> 3-6 (73s)
+    old-006-0 end 8: +1 -> 4-6 (85s)
+  -> 4-6 in 85s
+game old-006-1 (new vs models): Yellow models, Blue new
+    old-006-1 end 1: -4 -> 0-4 (11s)
+    old-006-1 end 2: +5 -> 5-4 (22s)
+    old-006-1 end 3: +1 -> 6-4 (30s)
+    old-006-1 end 4: +2 -> 8-4 (43s)
+    old-006-1 end 5: +1 -> 9-4 (53s)
+    old-006-1 end 6: -1 -> 9-5 (63s)
+    old-006-1 end 7: -1 -> 9-6 (71s)
+    old-006-1 end 8: -1 -> 9-7 (84s)
+  -> 9-7 in 84s
+game self-006 (new vs new): Yellow new, Blue new
+    self-006 end 1: -1 -> 0-1 (21s)
+    self-006 end 2: +3 -> 3-1 (40s)
+    self-006 end 3: +2 -> 5-1 (58s)
+    self-006 end 4: +1 -> 6-1 (78s)
+    self-006 end 5: -1 -> 6-2 (87s)
+    self-006 end 6: -1 -> 6-3 (104s)
+    self-006 end 7: -1 -> 6-4 (121s)
+    self-006 end 8: +1 -> 7-4 (135s)
+  -> 7-4 in 135s
+game v1-006-0 (new vs v1): Yellow new, Blue v1
+    v1-006-0 end 1: +1 -> 1-0 (36s)
+    v1-006-0 end 2: -1 -> 1-1 (68s)
+    v1-006-0 end 3: +1 -> 2-1 (96s)
+    v1-006-0 end 4: +1 -> 3-1 (139s)
+    v1-006-0 end 5: +1 -> 4-1 (180s)
+    v1-006-0 end 6: -2 -> 4-3 (214s)
+    v1-006-0 end 7: -1 -> 4-4 (255s)
+    v1-006-0 end 8: -1 -> 4-5 (285s)
+  -> 4-5 in 284s
+game v1-006-1 (new vs v1): Yellow v1, Blue new
+    v1-006-1 end 1: -2 -> 0-2 (41s)
+    v1-006-1 end 2: +1 -> 1-2 (73s)
+    v1-006-1 end 3: +1 -> 2-2 (103s)
+    v1-006-1 end 4: -1 -> 2-3 (140s)
+    v1-006-1 end 5: -1 -> 2-4 (181s)
+    v1-006-1 end 6: +2 -> 4-4 (214s)
+    v1-006-1 end 7: -3 -> 4-7 (252s)
+    v1-006-1 end 8: +4 -> 8-7 (290s)
+  -> 8-7 in 290s
+game old-007-0 (new vs models): Yellow new, Blue models
+    old-007-0 end 1: +1 -> 1-0 (14s)
+    old-007-0 end 2: +1 -> 2-0 (29s)
+    old-007-0 end 3: +1 -> 3-0 (41s)
+    old-007-0 end 4: -2 -> 3-2 (56s)
+    old-007-0 end 5: +3 -> 6-2 (67s)
+    old-007-0 end 6: +1 -> 7-2 (83s)
+    old-007-0 end 7: +2 -> 9-2 (93s)
+    old-007-0 end 8: +2 -> 11-2 (103s)
+  -> 11-2 in 103s
+game old-007-1 (new vs models): Yellow models, Blue new
+    old-007-1 end 1: -1 -> 0-1 (12s)
+    old-007-1 end 2: -1 -> 0-2 (27s)
+    old-007-1 end 3: -1 -> 0-3 (39s)
+    old-007-1 end 4: +2 -> 2-3 (55s)
+    old-007-1 end 5: -3 -> 2-6 (65s)
+    old-007-1 end 6: -1 -> 2-7 (82s)
+    old-007-1 end 7: -2 -> 2-9 (92s)
+    old-007-1 end 8: -2 -> 2-11 (101s)
+  -> 2-11 in 101s
+game self-007 (new vs new): Yellow new, Blue new
+    self-007 end 1: +1 -> 1-0 (18s)
+    self-007 end 2: -1 -> 1-1 (36s)
+    self-007 end 3: +1 -> 2-1 (55s)
+    self-007 end 4: -1 -> 2-2 (77s)
+    self-007 end 5: -1 -> 2-3 (96s)
+    self-007 end 6: +2 -> 4-3 (109s)
+    self-007 end 7: -2 -> 4-5 (125s)
+    self-007 end 8: +1 -> 5-5 (138s)
+    self-007 end 9: -1 -> 5-6 (162s)
+  -> 5-6 in 162s
+game v1-007-0 (new vs v1): Yellow new, Blue v1
+    v1-007-0 end 1: -2 -> 0-2 (39s)
+    v1-007-0 end 2: -2 -> 0-4 (86s)
+    v1-007-0 end 3: +1 -> 1-4 (118s)
+    v1-007-0 end 4: -2 -> 1-6 (151s)
+    v1-007-0 end 5: -1 -> 1-7 (192s)
+    v1-007-0 end 6: +2 -> 3-7 (227s)
+    v1-007-0 end 7: +3 -> 6-7 (284s)
+    v1-007-0 end 8: -1 -> 6-8 (318s)
+  -> 6-8 in 318s
+game v1-007-1 (new vs v1): Yellow v1, Blue new
+    v1-007-1 end 1: -1 -> 0-1 (29s)
+    v1-007-1 end 2: -1 -> 0-2 (64s)
+    v1-007-1 end 3: +1 -> 1-2 (108s)
+    v1-007-1 end 4: -4 -> 1-6 (148s)
+    v1-007-1 end 5: +2 -> 3-6 (193s)
+    v1-007-1 end 6: +1 -> 4-6 (215s)
+    v1-007-1 end 7: +2 -> 6-6 (237s)
+    v1-007-1 end 8: -3 -> 6-9 (269s)
+  -> 6-9 in 269s
+game old-008-0 (new vs models): Yellow new, Blue models
+    old-008-0 end 1: -2 -> 0-2 (15s)
+    old-008-0 end 2: +1 -> 1-2 (22s)
+    old-008-0 end 3: -1 -> 1-3 (35s)
+    old-008-0 end 4: +1 -> 2-3 (44s)
+    old-008-0 end 5: +1 -> 3-3 (55s)
+    old-008-0 end 6: +1 -> 4-3 (67s)
+    old-008-0 end 7: -3 -> 4-6 (82s)
+    old-008-0 end 8: +2 -> 6-6 (94s)
+    old-008-0 end 9: -2 -> 6-8 (105s)
+  -> 6-8 in 105s
+game old-008-1 (new vs models): Yellow models, Blue new
+    old-008-1 end 1: -4 -> 0-4 (17s)
+    old-008-1 end 2: +3 -> 3-4 (26s)
+    old-008-1 end 3: +1 -> 4-4 (37s)
+    old-008-1 end 4: -2 -> 4-6 (46s)
+    old-008-1 end 5: +1 -> 5-6 (64s)
+    old-008-1 end 6: -1 -> 5-7 (73s)
+    old-008-1 end 7: -1 -> 5-8 (88s)
+    old-008-1 end 8: +1 -> 6-8 (96s)
+  -> 6-8 in 96s
+game self-008 (new vs new): Yellow new, Blue new
+    self-008 end 1: -1 -> 0-1 (13s)
+    self-008 end 2: -1 -> 0-2 (29s)
+    self-008 end 3: +3 -> 3-2 (37s)
+    self-008 end 4: -1 -> 3-3 (51s)
+    self-008 end 5: +1 -> 4-3 (67s)
+    self-008 end 6: +1 -> 5-3 (84s)
+    self-008 end 7: +1 -> 6-3 (95s)
+    self-008 end 8: +1 -> 7-3 (112s)
+  -> 7-3 in 112s
+game v1-008-0 (new vs v1): Yellow new, Blue v1
+    v1-008-0 end 1: +1 -> 1-0 (38s)
+    v1-008-0 end 2: +2 -> 3-0 (78s)
+    v1-008-0 end 3: -1 -> 3-1 (113s)
+    v1-008-0 end 4: +1 -> 4-1 (155s)
+    v1-008-0 end 5: +2 -> 6-1 (192s)
+    v1-008-0 end 6: +2 -> 8-1 (225s)
+    v1-008-0 end 7: +2 -> 10-1 (261s)
+    v1-008-0 end 8: -1 -> 10-2 (294s)
+  -> 10-2 in 294s
+game v1-008-1 (new vs v1): Yellow v1, Blue new
+    v1-008-1 end 1: -2 -> 0-2 (33s)
+    v1-008-1 end 2: -5 -> 0-7 (74s)
+    v1-008-1 end 3: -3 -> 0-10 (113s)
+    v1-008-1 end 4: +1 -> 1-10 (152s)
+    v1-008-1 end 5: +2 -> 3-10 (191s)
+    v1-008-1 end 6: -1 -> 3-11 (234s)
+    v1-008-1 end 7: -1 -> 3-12 (270s)
+    v1-008-1 end 8: +1 -> 4-12 (303s)
+  -> 4-12 in 303s
+game old-009-0 (new vs models): Yellow new, Blue models
+    old-009-0 end 1: -3 -> 0-3 (10s)
+    old-009-0 end 2: -1 -> 0-4 (19s)
+    old-009-0 end 3: -1 -> 0-5 (34s)
+    old-009-0 end 4: -1 -> 0-6 (44s)
+    old-009-0 end 5: -2 -> 0-8 (53s)
+    old-009-0 end 6: -1 -> 0-9 (62s)
+    old-009-0 end 7: +1 -> 1-9 (71s)
+    old-009-0 end 8: +2 -> 3-9 (85s)
+  -> 3-9 in 84s
+game old-009-1 (new vs models): Yellow models, Blue new
+    old-009-1 end 1: -4 -> 0-4 (10s)
+    old-009-1 end 2: -1 -> 0-5 (22s)
+    old-009-1 end 3: +1 -> 1-5 (37s)
+    old-009-1 end 4: -2 -> 1-7 (47s)
+    old-009-1 end 5: +1 -> 2-7 (63s)
+    old-009-1 end 6: -1 -> 2-8 (79s)
+    old-009-1 end 7: -2 -> 2-10 (92s)
+    old-009-1 end 8: -3 -> 2-13 (111s)
+  -> 2-13 in 111s
+game self-009 (new vs new): Yellow new, Blue new
+    self-009 end 1: +1 -> 1-0 (15s)
+    self-009 end 2: +2 -> 3-0 (32s)
+    self-009 end 3: +1 -> 4-0 (51s)
+    self-009 end 4: -1 -> 4-1 (68s)
+    self-009 end 5: -1 -> 4-2 (92s)
+    self-009 end 6: +2 -> 6-2 (101s)
+    self-009 end 7: +1 -> 7-2 (118s)
+    self-009 end 8: +4 -> 11-2 (132s)
+  -> 11-2 in 132s
+game v1-009-0 (new vs v1): Yellow new, Blue v1
+    v1-009-0 end 1: +2 -> 2-0 (56s)
+    v1-009-0 end 2: +1 -> 3-0 (96s)
+    v1-009-0 end 3: -4 -> 3-4 (136s)
+    v1-009-0 end 4: +2 -> 5-4 (171s)
+    v1-009-0 end 5: +2 -> 7-4 (195s)
+    v1-009-0 end 6: -3 -> 7-7 (236s)
+    v1-009-0 end 7: +3 -> 10-7 (266s)
+    v1-009-0 end 8: +1 -> 11-7 (306s)
+  -> 11-7 in 306s
+game v1-009-1 (new vs v1): Yellow v1, Blue new
+    v1-009-1 end 1: +3 -> 3-0 (46s)
+    v1-009-1 end 2: -1 -> 3-1 (96s)
+    v1-009-1 end 3: +1 -> 4-1 (135s)
+    v1-009-1 end 4: -3 -> 4-4 (170s)
+    v1-009-1 end 5: -3 -> 4-7 (199s)
+    v1-009-1 end 6: +2 -> 6-7 (240s)
+    v1-009-1 end 7: +2 -> 8-7 (273s)
+    v1-009-1 end 8: +1 -> 9-7 (316s)
+  -> 9-7 in 316s
+game old-010-0 (new vs models): Yellow new, Blue models
+    old-010-0 end 1: -2 -> 0-2 (15s)
+    old-010-0 end 2: +1 -> 1-2 (31s)
+    old-010-0 end 3: +1 -> 2-2 (45s)
+    old-010-0 end 4: +1 -> 3-2 (64s)
+    old-010-0 end 5: -1 -> 3-3 (76s)
+    old-010-0 end 6: +1 -> 4-3 (86s)
+    old-010-0 end 7: -2 -> 4-5 (103s)
+    old-010-0 end 8: +2 -> 6-5 (110s)
+  -> 6-5 in 110s
+game old-010-1 (new vs models): Yellow models, Blue new
+    old-010-1 end 1: -2 -> 0-2 (16s)
+    old-010-1 end 2: -1 -> 0-3 (29s)
+    old-010-1 end 3: +1 -> 1-3 (46s)
+    old-010-1 end 4: -4 -> 1-7 (54s)
+    old-010-1 end 5: +1 -> 2-7 (69s)
+    old-010-1 end 6: +1 -> 3-7 (78s)
+    old-010-1 end 7: -2 -> 3-9 (90s)
+    old-010-1 end 8: -1 -> 3-10 (98s)
+  -> 3-10 in 98s
+game self-010 (new vs new): Yellow new, Blue new
+    self-010 end 1: +2 -> 2-0 (17s)
+    self-010 end 2: -1 -> 2-1 (25s)
+    self-010 end 3: -2 -> 2-3 (37s)
+    self-010 end 4: +2 -> 4-3 (50s)
+    self-010 end 5: +2 -> 6-3 (63s)
+    self-010 end 6: -1 -> 6-4 (79s)
+    self-010 end 7: -3 -> 6-7 (92s)
+    self-010 end 8: -1 -> 6-8 (116s)
+  -> 6-8 in 116s
+game v1-010-0 (new vs v1): Yellow new, Blue v1
+    v1-010-0 end 1: +1 -> 1-0 (57s)
+    v1-010-0 end 2: -2 -> 1-2 (93s)
+    v1-010-0 end 3: +1 -> 2-2 (125s)
+    v1-010-0 end 4: +2 -> 4-2 (153s)
+    v1-010-0 end 5: -1 -> 4-3 (190s)
+    v1-010-0 end 6: +4 -> 8-3 (228s)
+    v1-010-0 end 7: -2 -> 8-5 (274s)
+    v1-010-0 end 8: -1 -> 8-6 (298s)
+  -> 8-6 in 298s
+game v1-010-1 (new vs v1): Yellow v1, Blue new
+    v1-010-1 end 1: -2 -> 0-2 (29s)
+    v1-010-1 end 2: -2 -> 0-4 (60s)
+    v1-010-1 end 3: +2 -> 2-4 (104s)
+    v1-010-1 end 4: +1 -> 3-4 (143s)
+    v1-010-1 end 5: +2 -> 5-4 (184s)
+    v1-010-1 end 6: -2 -> 5-6 (220s)
+    v1-010-1 end 7: +1 -> 6-6 (260s)
+    v1-010-1 end 8: +1 -> 7-6 (317s)
+  -> 7-6 in 317s
+game old-011-0 (new vs models): Yellow new, Blue models
+    old-011-0 end 1: +1 -> 1-0 (10s)
+    old-011-0 end 2: -2 -> 1-2 (17s)
+    old-011-0 end 3: +2 -> 3-2 (25s)
+    old-011-0 end 4: +3 -> 6-2 (39s)
+    old-011-0 end 5: -3 -> 6-5 (52s)
+    old-011-0 end 6: +5 -> 11-5 (66s)
+    old-011-0 end 7: +2 -> 13-5 (83s)
+    old-011-0 end 8: -2 -> 13-7 (94s)
+  -> 13-7 in 94s
+game old-011-1 (new vs models): Yellow models, Blue new
+    old-011-1 end 1: +1 -> 1-0 (12s)
+    old-011-1 end 2: -3 -> 1-3 (20s)
+    old-011-1 end 3: -1 -> 1-4 (31s)
+    old-011-1 end 4: -1 -> 1-5 (40s)
+    old-011-1 end 5: +3 -> 4-5 (53s)
+    old-011-1 end 6: -5 -> 4-10 (66s)
+    old-011-1 end 7: -2 -> 4-12 (84s)
+    old-011-1 end 8: +2 -> 6-12 (94s)
+  -> 6-12 in 94s
+game self-011 (new vs new): Yellow new, Blue new
+    self-011 end 1: -1 -> 0-1 (9s)
+    self-011 end 2: +1 -> 1-1 (22s)
+    self-011 end 3: -1 -> 1-2 (33s)
+    self-011 end 4: -1 -> 1-3 (53s)
+    self-011 end 5: +1 -> 2-3 (65s)
+    self-011 end 6: +2 -> 4-3 (82s)
+    self-011 end 7: +2 -> 6-3 (102s)
+    self-011 end 8: -2 -> 6-5 (112s)
+  -> 6-5 in 112s
+game v1-011-0 (new vs v1): Yellow new, Blue v1
+    v1-011-0 end 1: +1 -> 1-0 (41s)
+    v1-011-0 end 2: +1 -> 2-0 (81s)
+    v1-011-0 end 3: +2 -> 4-0 (121s)
+    v1-011-0 end 4: -3 -> 4-3 (153s)
+    v1-011-0 end 5: -1 -> 4-4 (183s)
+    v1-011-0 end 6: +2 -> 6-4 (218s)
+    v1-011-0 end 7: -3 -> 6-7 (248s)
+    v1-011-0 end 8: -3 -> 6-10 (303s)
+  -> 6-10 in 303s
+game v1-011-1 (new vs v1): Yellow v1, Blue new
+    v1-011-1 end 1: +1 -> 1-0 (42s)
+    v1-011-1 end 2: -3 -> 1-3 (65s)
+    v1-011-1 end 3: -2 -> 1-5 (105s)
+    v1-011-1 end 4: +3 -> 4-5 (138s)
+    v1-011-1 end 5: +1 -> 5-5 (167s)
+    v1-011-1 end 6: -2 -> 5-7 (203s)
+    v1-011-1 end 7: +3 -> 8-7 (232s)
+    v1-011-1 end 8: +1 -> 9-7 (286s)
+  -> 9-7 in 286s
+game old-012-0 (new vs models): Yellow new, Blue models
+    old-012-0 end 1: -1 -> 0-1 (16s)
+    old-012-0 end 2: -1 -> 0-2 (24s)
+    old-012-0 end 3: +3 -> 3-2 (34s)
+    old-012-0 end 4: +1 -> 4-2 (49s)
+    old-012-0 end 5: -1 -> 4-3 (59s)
+    old-012-0 end 6: +1 -> 5-3 (69s)
+    old-012-0 end 7: +1 -> 6-3 (87s)
+    old-012-0 end 8: +1 -> 7-3 (105s)
+  -> 7-3 in 104s
+game old-012-1 (new vs models): Yellow models, Blue new
+    old-012-1 end 1: -3 -> 0-3 (17s)
+    old-012-1 end 2: +1 -> 1-3 (27s)
+    old-012-1 end 3: -1 -> 1-4 (39s)
+    old-012-1 end 4: -1 -> 1-5 (54s)
+    old-012-1 end 5: +3 -> 4-5 (64s)
+    old-012-1 end 6: -1 -> 4-6 (75s)
+    old-012-1 end 7: -1 -> 4-7 (93s)
+    old-012-1 end 8: -1 -> 4-8 (110s)
+  -> 4-8 in 110s
+game self-012 (new vs new): Yellow new, Blue new
+    self-012 end 1: +3 -> 3-0 (15s)
+    self-012 end 2: -3 -> 3-3 (30s)
+    self-012 end 3: -1 -> 3-4 (51s)
+    self-012 end 4: +2 -> 5-4 (65s)
+    self-012 end 5: +2 -> 7-4 (76s)
+    self-012 end 6: -1 -> 7-5 (88s)
+    self-012 end 7: +2 -> 9-5 (104s)
+    self-012 end 8: -4 -> 9-9 (125s)
+    self-012 end 9: +1 -> 10-9 (139s)
+  -> 10-9 in 139s
+game v1-012-0 (new vs v1): Yellow new, Blue v1
+    v1-012-0 end 1: +4 -> 4-0 (26s)
+    v1-012-0 end 2: +1 -> 5-0 (66s)
+    v1-012-0 end 3: -3 -> 5-3 (98s)
+    v1-012-0 end 4: +2 -> 7-3 (132s)
+    v1-012-0 end 5: -1 -> 7-4 (172s)
+    v1-012-0 end 6: -3 -> 7-7 (205s)
+    v1-012-0 end 7: -1 -> 7-8 (250s)
+    v1-012-0 end 8: -1 -> 7-9 (307s)
+  -> 7-9 in 307s
+game v1-012-1 (new vs v1): Yellow v1, Blue new
+    v1-012-1 end 1: -3 -> 0-3 (25s)
+    v1-012-1 end 2: -1 -> 0-4 (65s)
+    v1-012-1 end 3: +1 -> 1-4 (117s)
+    v1-012-1 end 4: +1 -> 2-4 (152s)
+    v1-012-1 end 5: +1 -> 3-4 (192s)
+    v1-012-1 end 6: -1 -> 3-5 (231s)
+    v1-012-1 end 7: -2 -> 3-7 (278s)
+    v1-012-1 end 8: +2 -> 5-7 (320s)
+  -> 5-7 in 320s
+game old-013-0 (new vs models): Yellow new, Blue models
+    old-013-0 end 1: -2 -> 0-2 (16s)
+    old-013-0 end 2: -1 -> 0-3 (29s)
+    old-013-0 end 3: -1 -> 0-4 (45s)
+    old-013-0 end 4: -3 -> 0-7 (60s)
+    old-013-0 end 5: -2 -> 0-9 (74s)
+    old-013-0 end 6: +1 -> 1-9 (91s)
+    old-013-0 end 7: -1 -> 1-10 (105s)
+    old-013-0 end 8: +2 -> 3-10 (115s)
+  -> 3-10 in 114s
+game old-013-1 (new vs models): Yellow models, Blue new
+    old-013-1 end 1: -3 -> 0-3 (16s)
+    old-013-1 end 2: +1 -> 1-3 (28s)
+    old-013-1 end 3: -3 -> 1-6 (47s)
+    old-013-1 end 4: -1 -> 1-7 (59s)
+    old-013-1 end 5: +1 -> 2-7 (78s)
+    old-013-1 end 6: +2 -> 4-7 (90s)
+    old-013-1 end 7: -4 -> 4-11 (98s)
+    old-013-1 end 8: -1 -> 4-12 (108s)
+  -> 4-12 in 108s
+game self-013 (new vs new): Yellow new, Blue new
+    self-013 end 1: -2 -> 0-2 (16s)
+    self-013 end 2: +1 -> 1-2 (27s)
+    self-013 end 3: -2 -> 1-4 (38s)
+    self-013 end 4: +4 -> 5-4 (53s)
+    self-013 end 5: -1 -> 5-5 (75s)
+    self-013 end 6: -1 -> 5-6 (102s)
+    self-013 end 7: +1 -> 6-6 (129s)
+    self-013 end 8: -2 -> 6-8 (147s)
+  -> 6-8 in 147s
+game v1-013-0 (new vs v1): Yellow new, Blue v1
+    v1-013-0 end 1: -1 -> 0-1 (35s)
+    v1-013-0 end 2: -1 -> 0-2 (75s)
+    v1-013-0 end 3: +4 -> 4-2 (108s)
+    v1-013-0 end 4: +2 -> 6-2 (135s)
+    v1-013-0 end 5: +2 -> 8-2 (172s)
+    v1-013-0 end 6: +2 -> 10-2 (215s)
+    v1-013-0 end 7: -1 -> 10-3 (256s)
+    v1-013-0 end 8: -2 -> 10-5 (288s)
+  -> 10-5 in 288s
+game v1-013-1 (new vs v1): Yellow v1, Blue new
+    v1-013-1 end 1: -1 -> 0-1 (37s)
+    v1-013-1 end 2: -1 -> 0-2 (79s)
+    v1-013-1 end 3: +3 -> 3-2 (132s)
+    v1-013-1 end 4: +1 -> 4-2 (168s)
+    v1-013-1 end 5: -2 -> 4-4 (200s)
+    v1-013-1 end 6: -2 -> 4-6 (237s)
+    v1-013-1 end 7: -1 -> 4-7 (287s)
+    v1-013-1 end 8: -2 -> 4-9 (336s)
+  -> 4-9 in 336s
+game old-014-0 (new vs models): Yellow new, Blue models
+    old-014-0 end 1: -2 -> 0-2 (12s)
+    old-014-0 end 2: +1 -> 1-2 (18s)
+    old-014-0 end 3: -3 -> 1-5 (33s)
+    old-014-0 end 4: +1 -> 2-5 (42s)
+    old-014-0 end 5: -1 -> 2-6 (61s)
+    old-014-0 end 6: -1 -> 2-7 (72s)
+    old-014-0 end 7: -2 -> 2-9 (80s)
+    old-014-0 end 8: +1 -> 3-9 (86s)
+  -> 3-9 in 86s
+game old-014-1 (new vs models): Yellow models, Blue new
+    old-014-1 end 1: +2 -> 2-0 (11s)
+    old-014-1 end 2: -1 -> 2-1 (16s)
+    old-014-1 end 3: +5 -> 7-1 (28s)
+    old-014-1 end 4: -1 -> 7-2 (37s)
+    old-014-1 end 5: +1 -> 8-2 (47s)
+    old-014-1 end 6: -3 -> 8-5 (58s)
+    old-014-1 end 7: -1 -> 8-6 (68s)
+    old-014-1 end 8: +1 -> 9-6 (79s)
+  -> 9-6 in 79s
+game self-014 (new vs new): Yellow new, Blue new
+    self-014 end 1: -1 -> 0-1 (11s)
+    self-014 end 2: +1 -> 1-1 (23s)
+    self-014 end 3: -3 -> 1-4 (33s)
+    self-014 end 4: -3 -> 1-7 (56s)
+    self-014 end 5: +2 -> 3-7 (68s)
+    self-014 end 6: +1 -> 4-7 (88s)
+    self-014 end 7: -4 -> 4-11 (107s)
+    self-014 end 8: -4 -> 4-15 (116s)
+  -> 4-15 in 116s
+game v1-014-0 (new vs v1): Yellow new, Blue v1
+    v1-014-0 end 1: +3 -> 3-0 (36s)
+    v1-014-0 end 2: +1 -> 4-0 (86s)
+    v1-014-0 end 3: +1 -> 5-0 (123s)
+    v1-014-0 end 4: -1 -> 5-1 (170s)
+    v1-014-0 end 5: +1 -> 6-1 (198s)
+    v1-014-0 end 6: -2 -> 6-3 (245s)
+    v1-014-0 end 7: +2 -> 8-3 (273s)
+    v1-014-0 end 8: -1 -> 8-4 (300s)
+  -> 8-4 in 300s
+game v1-014-1 (new vs v1): Yellow v1, Blue new
+    v1-014-1 end 1: +1 -> 1-0 (42s)
+    v1-014-1 end 2: -5 -> 1-5 (75s)
+    v1-014-1 end 3: +3 -> 4-5 (118s)
+    v1-014-1 end 4: -1 -> 4-6 (169s)
+    v1-014-1 end 5: +1 -> 5-6 (222s)
+    v1-014-1 end 6: -3 -> 5-9 (243s)
+    v1-014-1 end 7: -2 -> 5-11 (278s)
+    v1-014-1 end 8: -1 -> 5-12 (308s)
+  -> 5-12 in 308s
+game old-015-0 (new vs models): Yellow new, Blue models
+    old-015-0 end 1: -2 -> 0-2 (15s)
+    old-015-0 end 2: -1 -> 0-3 (25s)
+    old-015-0 end 3: -2 -> 0-5 (40s)
+    old-015-0 end 4: +3 -> 3-5 (46s)
+    old-015-0 end 5: -2 -> 3-7 (60s)
+    old-015-0 end 6: -1 -> 3-8 (68s)
+    old-015-0 end 7: -1 -> 3-9 (78s)
+    old-015-0 end 8: +2 -> 5-9 (86s)
+  -> 5-9 in 86s
+game old-015-1 (new vs models): Yellow models, Blue new
+    old-015-1 end 1: -2 -> 0-2 (11s)
+    old-015-1 end 2: +1 -> 1-2 (18s)
+    old-015-1 end 3: +1 -> 2-2 (28s)
+    old-015-1 end 4: -1 -> 2-3 (40s)
+    old-015-1 end 5: +3 -> 5-3 (55s)
+    old-015-1 end 6: -1 -> 5-4 (67s)
+    old-015-1 end 7: +3 -> 8-4 (78s)
+    old-015-1 end 8: -5 -> 8-9 (87s)
+  -> 8-9 in 87s
+game self-015 (new vs new): Yellow new, Blue new
+    self-015 end 1: +1 -> 1-0 (15s)
+    self-015 end 2: -3 -> 1-3 (32s)
+    self-015 end 3: -1 -> 1-4 (46s)
+    self-015 end 4: +1 -> 2-4 (66s)
+    self-015 end 5: -3 -> 2-7 (87s)
+    self-015 end 6: +3 -> 5-7 (119s)
+    self-015 end 7: +1 -> 6-7 (138s)
+    self-015 end 8: -1 -> 6-8 (161s)
+  -> 6-8 in 161s
+game v1-015-0 (new vs v1): Yellow new, Blue v1
+    v1-015-0 end 1: +1 -> 1-0 (35s)
+    v1-015-0 end 2: +1 -> 2-0 (79s)
+    v1-015-0 end 3: +3 -> 5-0 (118s)
+    v1-015-0 end 4: +1 -> 6-0 (160s)
+    v1-015-0 end 5: +1 -> 7-0 (195s)
+    v1-015-0 end 6: +0 -> 7-0 (228s)
+    v1-015-0 end 7: -2 -> 7-2 (261s)
+    v1-015-0 end 8: +1 -> 8-2 (288s)
+  -> 8-2 in 288s
+game v1-015-1 (new vs v1): Yellow v1, Blue new
+    v1-015-1 end 1: +1 -> 1-0 (40s)
+    v1-015-1 end 2: -1 -> 1-1 (74s)
+    v1-015-1 end 3: -3 -> 1-4 (115s)
+    v1-015-1 end 4: +1 -> 2-4 (140s)
+    v1-015-1 end 5: +2 -> 4-4 (168s)
+    v1-015-1 end 6: -1 -> 4-5 (209s)
+    v1-015-1 end 7: +3 -> 7-5 (255s)
+    v1-015-1 end 8: -1 -> 7-6 (297s)
+  -> 7-6 in 297s
+game old-016-0 (new vs models): Yellow new, Blue models
+    old-016-0 end 1: -3 -> 0-3 (18s)
+    old-016-0 end 2: +2 -> 2-3 (30s)
+    old-016-0 end 3: +2 -> 4-3 (39s)
+    old-016-0 end 4: +1 -> 5-3 (52s)
+    old-016-0 end 5: +3 -> 8-3 (70s)
+    old-016-0 end 6: -2 -> 8-5 (84s)
+    old-016-0 end 7: +2 -> 10-5 (94s)
+    old-016-0 end 8: -3 -> 10-8 (103s)
+  -> 10-8 in 103s
+game old-016-1 (new vs models): Yellow models, Blue new
+    old-016-1 end 1: +1 -> 1-0 (12s)
+    old-016-1 end 2: +1 -> 2-0 (21s)
+    old-016-1 end 3: -1 -> 2-1 (35s)
+    old-016-1 end 4: +2 -> 4-1 (48s)
+    old-016-1 end 5: -3 -> 4-4 (63s)
+    old-016-1 end 6: +2 -> 6-4 (83s)
+    old-016-1 end 7: +1 -> 7-4 (92s)
+    old-016-1 end 8: +1 -> 8-4 (100s)
+  -> 8-4 in 100s
+game self-016 (new vs new): Yellow new, Blue new
+    self-016 end 1: +1 -> 1-0 (14s)
+    self-016 end 2: -1 -> 1-1 (21s)
+    self-016 end 3: +2 -> 3-1 (38s)
+    self-016 end 4: -1 -> 3-2 (50s)
+    self-016 end 5: -1 -> 3-3 (58s)
+    self-016 end 6: +2 -> 5-3 (73s)
+    self-016 end 7: +1 -> 6-3 (96s)
+    self-016 end 8: +0 -> 6-3 (103s)
+  -> 6-3 in 103s
+game old-017-0 (new vs models): Yellow new, Blue models
+    old-017-0 end 1: -3 -> 0-3 (16s)
+    old-017-0 end 2: -1 -> 0-4 (30s)
+    old-017-0 end 3: -3 -> 0-7 (47s)
+    old-017-0 end 4: -1 -> 0-8 (52s)
+    old-017-0 end 5: -3 -> 0-11 (61s)
+    old-017-0 end 6: -3 -> 0-14 (69s)
+    old-017-0 end 7: +2 -> 2-14 (80s)
+    old-017-0 end 8: -2 -> 2-16 (95s)
+  -> 2-16 in 95s
+game old-017-1 (new vs models): Yellow models, Blue new
+    old-017-1 end 1: -1 -> 0-1 (18s)
+    old-017-1 end 2: +2 -> 2-1 (36s)
+    old-017-1 end 3: +4 -> 6-1 (54s)
+    old-017-1 end 4: -1 -> 6-2 (66s)
+    old-017-1 end 5: -1 -> 6-3 (77s)
+    old-017-1 end 6: +1 -> 7-3 (90s)
+    old-017-1 end 7: +2 -> 9-3 (106s)
+    old-017-1 end 8: +2 -> 11-3 (114s)
+  -> 11-3 in 114s
+game self-017 (new vs new): Yellow new, Blue new
+    self-017 end 1: +1 -> 1-0 (10s)
+    self-017 end 2: -1 -> 1-1 (33s)
+    self-017 end 3: -2 -> 1-3 (53s)
+    self-017 end 4: +1 -> 2-3 (69s)
+    self-017 end 5: -2 -> 2-5 (82s)
+    self-017 end 6: +3 -> 5-5 (99s)
+    self-017 end 7: -2 -> 5-7 (115s)
+    self-017 end 8: -2 -> 5-9 (131s)
+  -> 5-9 in 131s
+game old-018-0 (new vs models): Yellow new, Blue models
+    old-018-0 end 1: -1 -> 0-1 (17s)
+    old-018-0 end 2: -1 -> 0-2 (28s)
+    old-018-0 end 3: -1 -> 0-3 (37s)
+    old-018-0 end 4: -1 -> 0-4 (53s)
+    old-018-0 end 5: +2 -> 2-4 (64s)
+    old-018-0 end 6: +1 -> 3-4 (74s)
+    old-018-0 end 7: +1 -> 4-4 (83s)
+    old-018-0 end 8: +1 -> 5-4 (94s)
+  -> 5-4 in 94s
+game old-018-1 (new vs models): Yellow models, Blue new
+    old-018-1 end 1: +2 -> 2-0 (9s)
+    old-018-1 end 2: +1 -> 3-0 (18s)
+    old-018-1 end 3: -1 -> 3-1 (30s)
+    old-018-1 end 4: -4 -> 3-5 (47s)
+    old-018-1 end 5: -2 -> 3-7 (62s)
+    old-018-1 end 6: -1 -> 3-8 (70s)
+    old-018-1 end 7: +1 -> 4-8 (75s)
+    old-018-1 end 8: +1 -> 5-8 (84s)
+  -> 5-8 in 84s
+game self-018 (new vs new): Yellow new, Blue new
+    self-018 end 1: -1 -> 0-1 (20s)
+    self-018 end 2: +4 -> 4-1 (35s)
+    self-018 end 3: -2 -> 4-3 (47s)
+    self-018 end 4: -1 -> 4-4 (70s)
+    self-018 end 5: +1 -> 5-4 (88s)
+    self-018 end 6: -1 -> 5-5 (106s)
+    self-018 end 7: +2 -> 7-5 (124s)
+    self-018 end 8: +3 -> 10-5 (141s)
+  -> 10-5 in 141s
+game old-019-0 (new vs models): Yellow new, Blue models
+    old-019-0 end 1: -1 -> 0-1 (9s)
+    old-019-0 end 2: +4 -> 4-1 (24s)
+    old-019-0 end 3: -2 -> 4-3 (35s)
+    old-019-0 end 4: -1 -> 4-4 (46s)
+    old-019-0 end 5: -1 -> 4-5 (59s)
+    old-019-0 end 6: -1 -> 4-6 (67s)
+    old-019-0 end 7: +1 -> 5-6 (83s)
+    old-019-0 end 8: +1 -> 6-6 (102s)
+    old-019-0 end 9: -4 -> 6-10 (112s)
+  -> 6-10 in 112s
+game old-019-1 (new vs models): Yellow models, Blue new
+    old-019-1 end 1: -3 -> 0-3 (12s)
+    old-019-1 end 2: +1 -> 1-3 (23s)
+    old-019-1 end 3: +3 -> 4-3 (36s)
+    old-019-1 end 4: -1 -> 4-4 (47s)
+    old-019-1 end 5: -1 -> 4-5 (56s)
+    old-019-1 end 6: -1 -> 4-6 (71s)
+    old-019-1 end 7: +1 -> 5-6 (89s)
+    old-019-1 end 8: +1 -> 6-6 (102s)
+    old-019-1 end 9: +1 -> 7-6 (112s)
+  -> 7-6 in 112s
+game self-019 (new vs new): Yellow new, Blue new
+    self-019 end 1: +1 -> 1-0 (14s)
+    self-019 end 2: -3 -> 1-3 (26s)
+    self-019 end 3: -1 -> 1-4 (42s)
+    self-019 end 4: +3 -> 4-4 (62s)
+    self-019 end 5: -1 -> 4-5 (82s)
+    self-019 end 6: +1 -> 5-5 (100s)
+    self-019 end 7: -1 -> 5-6 (125s)
+    self-019 end 8: +1 -> 6-6 (135s)
+    self-019 end 9: +2 -> 8-6 (148s)
+  -> 8-6 in 148s
+game old-020-0 (new vs models): Yellow new, Blue models
+    old-020-0 end 1: +2 -> 2-0 (13s)
+    old-020-0 end 2: +1 -> 3-0 (23s)
+    old-020-0 end 3: -2 -> 3-2 (34s)
+    old-020-0 end 4: +5 -> 8-2 (44s)
+    old-020-0 end 5: +2 -> 10-2 (56s)
+    old-020-0 end 6: +2 -> 12-2 (72s)
+    old-020-0 end 7: -1 -> 12-3 (85s)
+    old-020-0 end 8: +3 -> 15-3 (94s)
+  -> 15-3 in 94s
+game old-020-1 (new vs models): Yellow models, Blue new
+    old-020-1 end 1: -3 -> 0-3 (14s)
+    old-020-1 end 2: -1 -> 0-4 (24s)
+    old-020-1 end 3: +2 -> 2-4 (38s)
+    old-020-1 end 4: -5 -> 2-9 (48s)
+    old-020-1 end 5: -3 -> 2-12 (58s)
+    old-020-1 end 6: +1 -> 3-12 (70s)
+    old-020-1 end 7: -2 -> 3-14 (85s)
+    old-020-1 end 8: +1 -> 4-14 (93s)
+  -> 4-14 in 92s
+game self-020 (new vs new): Yellow new, Blue new
+    self-020 end 1: +1 -> 1-0 (17s)
+    self-020 end 2: +0 -> 1-0 (27s)
+    self-020 end 3: -3 -> 1-3 (38s)
+    self-020 end 4: -1 -> 1-4 (54s)
+    self-020 end 5: -2 -> 1-6 (66s)
+    self-020 end 6: +2 -> 3-6 (79s)
+    self-020 end 7: -1 -> 3-7 (99s)
+    self-020 end 8: +5 -> 8-7 (112s)
+  -> 8-7 in 112s
+game old-021-0 (new vs models): Yellow new, Blue models
+    old-021-0 end 1: -2 -> 0-2 (6s)
+    old-021-0 end 2: +1 -> 1-2 (23s)
+    old-021-0 end 3: +3 -> 4-2 (44s)
+    old-021-0 end 4: -4 -> 4-6 (59s)
+    old-021-0 end 5: +2 -> 6-6 (75s)
+    old-021-0 end 6: -2 -> 6-8 (89s)
+    old-021-0 end 7: +1 -> 7-8 (105s)
+    old-021-0 end 8: -1 -> 7-9 (118s)
+  -> 7-9 in 118s
+game old-021-1 (new vs models): Yellow models, Blue new
+    old-021-1 end 1: -1 -> 0-1 (11s)
+    old-021-1 end 2: +2 -> 2-1 (32s)
+    old-021-1 end 3: +2 -> 4-1 (45s)
+    old-021-1 end 4: -4 -> 4-5 (58s)
+    old-021-1 end 5: -1 -> 4-6 (73s)
+    old-021-1 end 6: +1 -> 5-6 (85s)
+    old-021-1 end 7: +1 -> 6-6 (96s)
+    old-021-1 end 8: -5 -> 6-11 (109s)
+  -> 6-11 in 109s
+game self-021 (new vs new): Yellow new, Blue new
+    self-021 end 1: +1 -> 1-0 (22s)
+    self-021 end 2: -1 -> 1-1 (33s)
+    self-021 end 3: +2 -> 3-1 (55s)
+    self-021 end 4: +3 -> 6-1 (73s)
+    self-021 end 5: +1 -> 7-1 (89s)
+    self-021 end 6: -1 -> 7-2 (100s)
+    self-021 end 7: -2 -> 7-4 (114s)
+    self-021 end 8: +2 -> 9-4 (128s)
+  -> 9-4 in 128s
+game old-022-0 (new vs models): Yellow new, Blue models
+    old-022-0 end 1: -2 -> 0-2 (21s)
+    old-022-0 end 2: -1 -> 0-3 (26s)
+    old-022-0 end 3: +5 -> 5-3 (42s)
+    old-022-0 end 4: -3 -> 5-6 (49s)
+    old-022-0 end 5: -1 -> 5-7 (58s)
+    old-022-0 end 6: -1 -> 5-8 (66s)
+    old-022-0 end 7: -2 -> 5-10 (75s)
+    old-022-0 end 8: -1 -> 5-11 (83s)
+  -> 5-11 in 83s
+game old-022-1 (new vs models): Yellow models, Blue new
+    old-022-1 end 1: -2 -> 0-2 (15s)
+    old-022-1 end 2: -1 -> 0-3 (27s)
+    old-022-1 end 3: +5 -> 5-3 (44s)
+    old-022-1 end 4: +1 -> 6-3 (51s)
+    old-022-1 end 5: +1 -> 7-3 (61s)
+    old-022-1 end 6: -2 -> 7-5 (68s)
+    old-022-1 end 7: -1 -> 7-6 (83s)
+    old-022-1 end 8: -1 -> 7-7 (102s)
+    old-022-1 end 9: -1 -> 7-8 (116s)
+  -> 7-8 in 116s
+game self-022 (new vs new): Yellow new, Blue new
+    self-022 end 1: +4 -> 4-0 (22s)
+    self-022 end 2: +1 -> 5-0 (37s)
+    self-022 end 3: -3 -> 5-3 (53s)
+    self-022 end 4: -3 -> 5-6 (63s)
+    self-022 end 5: -1 -> 5-7 (85s)
+    self-022 end 6: -2 -> 5-9 (103s)
+    self-022 end 7: +1 -> 6-9 (125s)
+    self-022 end 8: -2 -> 6-11 (136s)
+  -> 6-11 in 136s
+game old-023-0 (new vs models): Yellow new, Blue models
+    old-023-0 end 1: +1 -> 1-0 (11s)
+    old-023-0 end 2: -2 -> 1-2 (24s)
+    old-023-0 end 3: +3 -> 4-2 (38s)
+    old-023-0 end 4: -1 -> 4-3 (49s)
+    old-023-0 end 5: +3 -> 7-3 (64s)
+    old-023-0 end 6: +1 -> 8-3 (78s)
+    old-023-0 end 7: -2 -> 8-5 (93s)
+    old-023-0 end 8: +2 -> 10-5 (105s)
+  -> 10-5 in 105s
+game old-023-1 (new vs models): Yellow models, Blue new
+    old-023-1 end 1: +1 -> 1-0 (12s)
+    old-023-1 end 2: -2 -> 1-2 (19s)
+    old-023-1 end 3: +2 -> 3-2 (33s)
+    old-023-1 end 4: +1 -> 4-2 (42s)
+    old-023-1 end 5: +3 -> 7-2 (57s)
+    old-023-1 end 6: +2 -> 9-2 (68s)
+    old-023-1 end 7: +0 -> 9-2 (74s)
+    old-023-1 end 8: -1 -> 9-3 (79s)
+  -> 9-3 in 79s
+game self-023 (new vs new): Yellow new, Blue new
+    self-023 end 1: -1 -> 0-1 (21s)
+    self-023 end 2: -1 -> 0-2 (34s)
+    self-023 end 3: -1 -> 0-3 (51s)
+    self-023 end 4: -6 -> 0-9 (67s)
+    self-023 end 5: +1 -> 1-9 (82s)
+    self-023 end 6: -2 -> 1-11 (95s)
+    self-023 end 7: +2 -> 3-11 (107s)
+    self-023 end 8: -2 -> 3-13 (119s)
+  -> 3-13 in 119s
+game old-024-0 (new vs models): Yellow new, Blue models
+    old-024-0 end 1: +1 -> 1-0 (18s)
+    old-024-0 end 2: -3 -> 1-3 (31s)
+    old-024-0 end 3: +1 -> 2-3 (40s)
+    old-024-0 end 4: +3 -> 5-3 (54s)
+    old-024-0 end 5: +4 -> 9-3 (72s)
+    old-024-0 end 6: -2 -> 9-5 (83s)
+    old-024-0 end 7: -1 -> 9-6 (94s)
+    old-024-0 end 8: +2 -> 11-6 (105s)
+  -> 11-6 in 105s
+game old-024-1 (new vs models): Yellow models, Blue new
+    old-024-1 end 1: -2 -> 0-2 (15s)
+    old-024-1 end 2: +1 -> 1-2 (32s)
+    old-024-1 end 3: +1 -> 2-2 (40s)
+    old-024-1 end 4: -1 -> 2-3 (53s)
+    old-024-1 end 5: -2 -> 2-5 (67s)
+    old-024-1 end 6: +2 -> 4-5 (78s)
+    old-024-1 end 7: -1 -> 4-6 (89s)
+    old-024-1 end 8: +1 -> 5-6 (101s)
+  -> 5-6 in 101s
+game self-024 (new vs new): Yellow new, Blue new
+    self-024 end 1: +1 -> 1-0 (17s)
+    self-024 end 2: -1 -> 1-1 (31s)
+    self-024 end 3: -2 -> 1-3 (52s)
+    self-024 end 4: +1 -> 2-3 (67s)
+    self-024 end 5: -2 -> 2-5 (80s)
+    self-024 end 6: -1 -> 2-6 (95s)
+    self-024 end 7: -1 -> 2-7 (113s)
+    self-024 end 8: -1 -> 2-8 (128s)
+  -> 2-8 in 128s
+game old-025-0 (new vs models): Yellow new, Blue models
+    old-025-0 end 1: +1 -> 1-0 (9s)
+    old-025-0 end 2: +1 -> 2-0 (27s)
+    old-025-0 end 3: +1 -> 3-0 (37s)
+    old-025-0 end 4: -1 -> 3-1 (52s)
+    old-025-0 end 5: +2 -> 5-1 (64s)
+    old-025-0 end 6: -1 -> 5-2 (73s)
+    old-025-0 end 7: -1 -> 5-3 (85s)
+    old-025-0 end 8: -1 -> 5-4 (99s)
+  -> 5-4 in 99s
+game old-025-1 (new vs models): Yellow models, Blue new
+    old-025-1 end 1: -4 -> 0-4 (9s)
+    old-025-1 end 2: +3 -> 3-4 (22s)
+    old-025-1 end 3: -2 -> 3-6 (31s)
+    old-025-1 end 4: +1 -> 4-6 (46s)
+    old-025-1 end 5: -2 -> 4-8 (58s)
+    old-025-1 end 6: +1 -> 5-8 (68s)
+    old-025-1 end 7: +1 -> 6-8 (79s)
+    old-025-1 end 8: +1 -> 7-8 (94s)
+  -> 7-8 in 94s
+game self-025 (new vs new): Yellow new, Blue new
+    self-025 end 1: +1 -> 1-0 (21s)
+    self-025 end 2: -2 -> 1-2 (33s)
+    self-025 end 3: +6 -> 7-2 (50s)
+    self-025 end 4: -3 -> 7-5 (59s)
+    self-025 end 5: -2 -> 7-7 (69s)
+    self-025 end 6: -1 -> 7-8 (82s)
+    self-025 end 7: -3 -> 7-11 (97s)
+    self-025 end 8: -1 -> 7-12 (112s)
+  -> 7-12 in 112s
+game old-026-0 (new vs models): Yellow new, Blue models
+    old-026-0 end 1: -1 -> 0-1 (16s)
+    old-026-0 end 2: +2 -> 2-1 (30s)
+    old-026-0 end 3: +3 -> 5-1 (48s)
+    old-026-0 end 4: +2 -> 7-1 (67s)
+    old-026-0 end 5: +2 -> 9-1 (77s)
+    old-026-0 end 6: -2 -> 9-3 (82s)
+    old-026-0 end 7: +2 -> 11-3 (98s)
+    old-026-0 end 8: +1 -> 12-3 (111s)
+  -> 12-3 in 111s
+game old-026-1 (new vs models): Yellow models, Blue new
+    old-026-1 end 1: -1 -> 0-1 (11s)
+    old-026-1 end 2: -1 -> 0-2 (30s)
+    old-026-1 end 3: +1 -> 1-2 (48s)
+    old-026-1 end 4: +1 -> 2-2 (63s)
+    old-026-1 end 5: +4 -> 6-2 (73s)
+    old-026-1 end 6: -1 -> 6-3 (85s)
+    old-026-1 end 7: -1 -> 6-4 (94s)
+    old-026-1 end 8: +1 -> 7-4 (110s)
+  -> 7-4 in 110s
+game self-026 (new vs new): Yellow new, Blue new
+    self-026 end 1: +3 -> 3-0 (8s)
+    self-026 end 2: -4 -> 3-4 (28s)
+    self-026 end 3: -2 -> 3-6 (43s)
+    self-026 end 4: -2 -> 3-8 (59s)
+    self-026 end 5: +1 -> 4-8 (76s)
+    self-026 end 6: -1 -> 4-9 (91s)
+    self-026 end 7: +2 -> 6-9 (109s)
+    self-026 end 8: +1 -> 7-9 (123s)
+  -> 7-9 in 123s
+game old-027-0 (new vs models): Yellow new, Blue models
+    old-027-0 end 1: -1 -> 0-1 (13s)
+    old-027-0 end 2: +2 -> 2-1 (24s)
+    old-027-0 end 3: -2 -> 2-3 (37s)
+    old-027-0 end 4: +1 -> 3-3 (46s)
+    old-027-0 end 5: +2 -> 5-3 (62s)
+    old-027-0 end 6: -1 -> 5-4 (80s)
+    old-027-0 end 7: +2 -> 7-4 (88s)
+    old-027-0 end 8: +1 -> 8-4 (101s)
+  -> 8-4 in 101s
+game old-027-1 (new vs models): Yellow models, Blue new
+    old-027-1 end 1: +3 -> 3-0 (15s)
+    old-027-1 end 2: -2 -> 3-2 (27s)
+    old-027-1 end 3: +2 -> 5-2 (41s)
+    old-027-1 end 4: +1 -> 6-2 (51s)
+    old-027-1 end 5: -1 -> 6-3 (65s)
+    old-027-1 end 6: +4 -> 10-3 (83s)
+    old-027-1 end 7: -1 -> 10-4 (90s)
+    old-027-1 end 8: -2 -> 10-6 (103s)
+  -> 10-6 in 103s
+game self-027 (new vs new): Yellow new, Blue new
+    self-027 end 1: +1 -> 1-0 (15s)
+    self-027 end 2: +1 -> 2-0 (27s)
+    self-027 end 3: +3 -> 5-0 (36s)
+    self-027 end 4: -4 -> 5-4 (56s)
+    self-027 end 5: -2 -> 5-6 (67s)
+    self-027 end 6: -3 -> 5-9 (87s)
+    self-027 end 7: -2 -> 5-11 (104s)
+    self-027 end 8: +2 -> 7-11 (119s)
+  -> 7-11 in 119s
+game old-028-0 (new vs models): Yellow new, Blue models
+    old-028-0 end 1: +1 -> 1-0 (11s)
+    old-028-0 end 2: +2 -> 3-0 (22s)
+    old-028-0 end 3: +3 -> 6-0 (35s)
+    old-028-0 end 4: -3 -> 6-3 (45s)
+    old-028-0 end 5: -2 -> 6-5 (53s)
+    old-028-0 end 6: -1 -> 6-6 (68s)
+    old-028-0 end 7: -2 -> 6-8 (84s)
+    old-028-0 end 8: +1 -> 7-8 (96s)
+  -> 7-8 in 96s
+game old-028-1 (new vs models): Yellow models, Blue new
+    old-028-1 end 1: +1 -> 1-0 (10s)
+    old-028-1 end 2: +2 -> 3-0 (26s)
+    old-028-1 end 3: +1 -> 4-0 (38s)
+    old-028-1 end 4: -1 -> 4-1 (48s)
+    old-028-1 end 5: -1 -> 4-2 (60s)
+    old-028-1 end 6: +2 -> 6-2 (80s)
+    old-028-1 end 7: +2 -> 8-2 (90s)
+    old-028-1 end 8: -2 -> 8-4 (96s)
+  -> 8-4 in 96s
+game self-028 (new vs new): Yellow new, Blue new
+    self-028 end 1: +1 -> 1-0 (13s)
+    self-028 end 2: -2 -> 1-2 (24s)
+    self-028 end 3: +1 -> 2-2 (31s)
+    self-028 end 4: -4 -> 2-6 (41s)
+    self-028 end 5: +1 -> 3-6 (65s)
+    self-028 end 6: +1 -> 4-6 (77s)
+    self-028 end 7: +1 -> 5-6 (92s)
+    self-028 end 8: -2 -> 5-8 (116s)
+  -> 5-8 in 116s
+game old-029-0 (new vs models): Yellow new, Blue models
+    old-029-0 end 1: -4 -> 0-4 (16s)
+    old-029-0 end 2: +1 -> 1-4 (28s)
+    old-029-0 end 3: -1 -> 1-5 (44s)
+    old-029-0 end 4: -2 -> 1-7 (55s)
+    old-029-0 end 5: +5 -> 6-7 (64s)
+    old-029-0 end 6: +3 -> 9-7 (75s)
+    old-029-0 end 7: +4 -> 13-7 (87s)
+    old-029-0 end 8: +1 -> 14-7 (100s)
+  -> 14-7 in 100s
+game old-029-1 (new vs models): Yellow models, Blue new
+    old-029-1 end 1: -1 -> 0-1 (15s)
+    old-029-1 end 2: +1 -> 1-1 (25s)
+    old-029-1 end 3: +1 -> 2-1 (38s)
+    old-029-1 end 4: +2 -> 4-1 (51s)
+    old-029-1 end 5: -3 -> 4-4 (62s)
+    old-029-1 end 6: +3 -> 7-4 (74s)
+    old-029-1 end 7: +2 -> 9-4 (88s)
+    old-029-1 end 8: -3 -> 9-7 (95s)
+  -> 9-7 in 95s
+game self-029 (new vs new): Yellow new, Blue new
+    self-029 end 1: +1 -> 1-0 (9s)
+    self-029 end 2: -3 -> 1-3 (30s)
+    self-029 end 3: -2 -> 1-5 (40s)
+    self-029 end 4: -1 -> 1-6 (57s)
+    self-029 end 5: -1 -> 1-7 (77s)
+    self-029 end 6: -1 -> 1-8 (92s)
+    self-029 end 7: +2 -> 3-8 (104s)
+    self-029 end 8: -3 -> 3-11 (114s)
+  -> 3-11 in 114s
+game self-030 (new vs new): Yellow new, Blue new
+    self-030 end 1: -1 -> 0-1 (17s)
+    self-030 end 2: +4 -> 4-1 (31s)
+    self-030 end 3: -1 -> 4-2 (40s)
+    self-030 end 4: -3 -> 4-5 (54s)
+    self-030 end 5: +1 -> 5-5 (69s)
+    self-030 end 6: +2 -> 7-5 (86s)
+    self-030 end 7: -1 -> 7-6 (106s)
+    self-030 end 8: +1 -> 8-6 (124s)
+  -> 8-6 in 124s
+game self-031 (new vs new): Yellow new, Blue new
+    self-031 end 1: +1 -> 1-0 (15s)
+    self-031 end 2: -3 -> 1-3 (36s)
+    self-031 end 3: +2 -> 3-3 (51s)
+    self-031 end 4: -4 -> 3-7 (70s)
+    self-031 end 5: -1 -> 3-8 (85s)
+    self-031 end 6: +2 -> 5-8 (102s)
+    self-031 end 7: +1 -> 6-8 (121s)
+    self-031 end 8: -1 -> 6-9 (142s)
+  -> 6-9 in 142s
+game self-032 (new vs new): Yellow new, Blue new
+    self-032 end 1: +3 -> 3-0 (13s)
+    self-032 end 2: -5 -> 3-5 (28s)
+    self-032 end 3: +2 -> 5-5 (45s)
+    self-032 end 4: +1 -> 6-5 (71s)
+    self-032 end 5: +1 -> 7-5 (87s)
+    self-032 end 6: +1 -> 8-5 (101s)
+    self-032 end 7: +1 -> 9-5 (117s)
+    self-032 end 8: -1 -> 9-6 (128s)
+  -> 9-6 in 128s
+game self-033 (new vs new): Yellow new, Blue new
+    self-033 end 1: +1 -> 1-0 (18s)
+    self-033 end 2: -3 -> 1-3 (28s)
+    self-033 end 3: +1 -> 2-3 (42s)
+    self-033 end 4: +1 -> 3-3 (53s)
+    self-033 end 5: -2 -> 3-5 (71s)
+    self-033 end 6: +3 -> 6-5 (93s)
+    self-033 end 7: +2 -> 8-5 (105s)
+    self-033 end 8: +1 -> 9-5 (112s)
+  -> 9-5 in 112s
+game self-034 (new vs new): Yellow new, Blue new
+    self-034 end 1: +1 -> 1-0 (13s)
+    self-034 end 2: +2 -> 3-0 (35s)
+    self-034 end 3: +3 -> 6-0 (53s)
+    self-034 end 4: +1 -> 7-0 (63s)
+    self-034 end 5: -1 -> 7-1 (79s)
+    self-034 end 6: +1 -> 8-1 (94s)
+    self-034 end 7: -5 -> 8-6 (108s)
+    self-034 end 8: +2 -> 10-6 (133s)
+  -> 10-6 in 133s
+game self-035 (new vs new): Yellow new, Blue new
+    self-035 end 1: -1 -> 0-1 (10s)
+    self-035 end 2: +1 -> 1-1 (31s)
+    self-035 end 3: -3 -> 1-4 (43s)
+    self-035 end 4: -1 -> 1-5 (57s)
+    self-035 end 5: -3 -> 1-8 (83s)
+    self-035 end 6: -1 -> 1-9 (95s)
+    self-035 end 7: -1 -> 1-10 (107s)
+    self-035 end 8: -1 -> 1-11 (122s)
+  -> 1-11 in 122s
+game self-036 (new vs new): Yellow new, Blue new
+    self-036 end 1: -4 -> 0-4 (18s)
+    self-036 end 2: +1 -> 1-4 (32s)
+    self-036 end 3: -2 -> 1-6 (52s)
+    self-036 end 4: -1 -> 1-7 (63s)
+    self-036 end 5: +2 -> 3-7 (76s)
+    self-036 end 6: +1 -> 4-7 (92s)
+    self-036 end 7: +2 -> 6-7 (104s)
+    self-036 end 8: +1 -> 7-7 (121s)
+    self-036 end 9: -1 -> 7-8 (136s)
+  -> 7-8 in 136s
+game self-037 (new vs new): Yellow new, Blue new
+    self-037 end 1: +2 -> 2-0 (11s)
+    self-037 end 2: -1 -> 2-1 (22s)
+    self-037 end 3: -3 -> 2-4 (41s)
+    self-037 end 4: -1 -> 2-5 (61s)
+    self-037 end 5: -2 -> 2-7 (80s)
+    self-037 end 6: +2 -> 4-7 (97s)
+    self-037 end 7: -1 -> 4-8 (116s)
+    self-037 end 8: -1 -> 4-9 (128s)
+  -> 4-9 in 128s
+game self-038 (new vs new): Yellow new, Blue new
+    self-038 end 1: -2 -> 0-2 (22s)
+    self-038 end 2: +4 -> 4-2 (41s)
+    self-038 end 3: -2 -> 4-4 (57s)
+    self-038 end 4: +1 -> 5-4 (72s)
+    self-038 end 5: +2 -> 7-4 (95s)
+    self-038 end 6: -3 -> 7-7 (111s)
+    self-038 end 7: -1 -> 7-8 (124s)
+    self-038 end 8: +1 -> 8-8 (139s)
+    self-038 end 9: -1 -> 8-9 (159s)
+  -> 8-9 in 159s
+game self-039 (new vs new): Yellow new, Blue new
+    self-039 end 1: +1 -> 1-0 (11s)
+    self-039 end 2: +1 -> 2-0 (27s)
+    self-039 end 3: +1 -> 3-0 (46s)
+    self-039 end 4: +1 -> 4-0 (72s)
+    self-039 end 5: -2 -> 4-2 (95s)
+    self-039 end 6: +1 -> 5-2 (112s)
+    self-039 end 7: +2 -> 7-2 (133s)
+    self-039 end 8: -2 -> 7-4 (143s)
+  -> 7-4 in 143s
+# Head-to-head and calibration (run_20261212)
+
+Full games in the physics replica (`engine/match.py`): **new** = the AI since 2026-12-12 (value models, miss side, reply lookahead on stones 13–15, near-tie rule), **models** = the AI before that, **v1** = rollouts and the hand-set win table. Pairs are played on the same throws with colours swapped.
+
+Skill [6, 6, 6] for both teams, ice [18, 25, 34, 0], 8.0 s per decision. 132 games so far (started 2026-12-12 03:45).
+
+## Strength
+
+| Match | Games (pairs) | Score of the first engine | 95% range | Elo | Avg margin |
+|---|---|---|---|---|---|
+| new vs v1 | 32 (16) | 62% | 46–79% | +89 | +2.16 pts |
+| new vs models | 60 (30) | 53% | 40–67% | +23 | +0.82 pts |
+
+## Calibration: self-play only (new vs new)
+
+5200 decisions in 40 games. Brier score 0.182 (a coin flip: 0.250); average predicted 50.1%, won 50.0%.
+
+| Predicted win chance | Decisions | Average predicted | Actually won |
+|---|---|---|---|
+| 0–10% | 483 | 4% | 3% |
+| 10–20% | 316 | 15% | 14% |
+| 20–30% | 349 | 26% | 26% |
+| 30–40% | 454 | 35% | 39% |
+| 40–50% | 990 | 46% | 48% |
+| 50–60% | 1004 | 55% | 52% |
+| 60–70% | 444 | 65% | 60% |
+| 70–80% | 355 | 75% | 77% |
+| 80–90% | 319 | 85% | 85% |
+| 90–100% | 486 | 96% | 97% |
+
+## Calibration: self-play and new vs models
+
+12960 decisions in 100 games. Brier score 0.166 (a coin flip: 0.250); average predicted 50.1%, won 50.0%.
+
+| Predicted win chance | Decisions | Average predicted | Actually won |
+|---|---|---|---|
+| 0–10% | 1444 | 3% | 3% |
+| 10–20% | 782 | 15% | 12% |
+| 20–30% | 979 | 25% | 24% |
+| 30–40% | 1164 | 35% | 32% |
+| 40–50% | 2104 | 46% | 45% |
+| 50–60% | 2101 | 55% | 55% |
+| 60–70% | 1142 | 65% | 67% |
+| 70–80% | 1003 | 75% | 77% |
+| 80–90% | 775 | 85% | 87% |
+| 90–100% | 1466 | 97% | 97% |
+
+Decisions within one game are not independent, so the bins are noisier than their counts suggest; the strength ranges come from the pairs.
+

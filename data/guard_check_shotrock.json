@@ -1,0 +1,382 @@
+{
+ "skill": [
+  6,
+  6,
+  6
+ ],
+ "ice": [
+  18,
+  25,
+  34,
+  0
+ ],
+ "depth": 0,
+ "trajectories": 32,
+ "spots": [
+  {
+   "spot": "s1: stone 15, no hammer, down 1, end 5, shot stone Y1 0.5 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 2,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the top eight-foot",
+     "kind": "draw",
+     "wp": 0.3888229884233082,
+     "make": 0.15625,
+     "one_shot_same_throws": 0.37174928084650183,
+     "deep": 0.38994973923571996,
+     "deep_se": 0.023076636628571224,
+     "depth_effect": 0.018200458389218077,
+     "depth_effect_se": 0.023614115029506815
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (tight)",
+     "kind": "guard",
+     "wp": 0.3765362391397132,
+     "make": 0.4296875,
+     "one_shot_same_throws": 0.33956740180311634,
+     "deep": 0.38512334309892815,
+     "deep_se": 0.021188839035382764,
+     "depth_effect": 0.04555594129581179,
+     "depth_effect_se": 0.021411226059973986,
+     "deep_gap": -0.004826396136791781,
+     "deep_gap_se": 0.02234793945972026,
+     "one_shot_gap": -0.032181879043385486
+    }
+   ],
+   "secs": 41.1
+  },
+  {
+   "spot": "s2: stone 11, no hammer, tied, end 5, shot stone Y1 0.8 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 6,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "guard our Y1 (medium)",
+     "kind": "guard",
+     "wp": 0.47038168068663183,
+     "make": 0.4609375,
+     "one_shot_same_throws": 0.468140035376128,
+     "deep": 0.5092173990270616,
+     "deep_se": 0.032505655047211986,
+     "depth_effect": 0.041077363650933674,
+     "depth_effect_se": 0.03285334633704993
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (tight)",
+     "kind": "guard",
+     "wp": 0.4674463532649855,
+     "make": 0.421875,
+     "one_shot_same_throws": 0.4679060115564013,
+     "deep": 0.46333328948698294,
+     "deep_se": 0.03564358007827195,
+     "depth_effect": -0.004572722069418379,
+     "depth_effect_se": 0.036720444601934035,
+     "deep_gap": -0.04588410954007876,
+     "deep_gap_se": 0.03668149948132875,
+     "one_shot_gap": -0.00023402381972670652
+    },
+    {
+     "role": "best other call",
+     "name": "draw to the top twelve-foot",
+     "kind": "draw",
+     "wp": 0.46957260034720955,
+     "make": 0.15625,
+     "one_shot_same_throws": 0.47146627155396004,
+     "deep": 0.473990334441435,
+     "deep_se": 0.03779695538029458,
+     "depth_effect": 0.002524062887475035,
+     "depth_effect_se": 0.03761587953136987,
+     "deep_gap": -0.0352270645856267,
+     "deep_gap_se": 0.04476255516806721,
+     "one_shot_gap": 0.003326236177831947
+    }
+   ],
+   "secs": 396.6
+  },
+  {
+   "spot": "s3: stone 14, hammer, tied, end 7, shot stone B1 0.6 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 3,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "tap back Y1",
+     "kind": "tap",
+     "wp": 0.6568900209277748,
+     "make": 0.2734375,
+     "one_shot_same_throws": 0.6481895117468441,
+     "deep": 0.6511297789950501,
+     "deep_se": 0.035332998261468,
+     "depth_effect": 0.0029402672482057753,
+     "depth_effect_se": 0.031726116762109895
+    },
+    {
+     "role": "best guard our B1",
+     "name": "guard our B1 (medium)",
+     "kind": "guard",
+     "wp": 0.6392309371352372,
+     "make": 0.4765625,
+     "one_shot_same_throws": 0.636599383468341,
+     "deep": 0.601172078821411,
+     "deep_se": 0.039173558591171886,
+     "depth_effect": -0.03542730464693006,
+     "depth_effect_se": 0.039277390338190894,
+     "deep_gap": -0.04995770017363907,
+     "deep_gap_se": 0.041880603121410724,
+     "one_shot_gap": -0.011590128278503233
+    }
+   ],
+   "secs": 111.6
+  },
+  {
+   "spot": "s4: stone 13, no hammer, up 1, end 3, shot stone Y1 0.9 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 4,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the top twelve-foot",
+     "kind": "draw",
+     "wp": 0.5530766828904403,
+     "make": 0.15625,
+     "one_shot_same_throws": 0.553560946253132,
+     "deep": 0.556427806813091,
+     "deep_se": 0.019673773734533245,
+     "depth_effect": 0.00286686055995905,
+     "depth_effect_se": 0.019864574670301074
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (tight)",
+     "kind": "guard",
+     "wp": 0.5465248055722287,
+     "make": 0.421875,
+     "one_shot_same_throws": 0.5446919576505975,
+     "deep": 0.5671981896045526,
+     "deep_se": 0.021750985714203336,
+     "depth_effect": 0.022506231953955035,
+     "depth_effect_se": 0.022348350318877813,
+     "deep_gap": 0.010770382791461591,
+     "deep_gap_se": 0.02728546451066257,
+     "one_shot_gap": -0.008868988602534392
+    }
+   ],
+   "secs": 161.8
+  },
+  {
+   "spot": "s5: stone 12, hammer, down 1, end 6, shot stone B1 1.3 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 5,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the button",
+     "kind": "draw",
+     "wp": 0.48733137814671806,
+     "make": 0.1875,
+     "one_shot_same_throws": 0.48925896297903104,
+     "deep": 0.4685919447167622,
+     "deep_se": 0.03564144279443585,
+     "depth_effect": -0.020667018262268886,
+     "depth_effect_se": 0.03575227814787282
+    },
+    {
+     "role": "best guard our B1",
+     "name": "guard our B1 (medium)",
+     "kind": "guard",
+     "wp": 0.45836846255353575,
+     "make": 0.4765625,
+     "one_shot_same_throws": 0.4534490230595385,
+     "deep": 0.48785003525781834,
+     "deep_se": 0.037236493721208005,
+     "depth_effect": 0.03440101219827988,
+     "depth_effect_se": 0.03575907392358587,
+     "deep_gap": 0.019258090541056185,
+     "deep_gap_se": 0.04142925819012326,
+     "one_shot_gap": -0.035809939919492585
+    }
+   ],
+   "secs": 228.7
+  },
+  {
+   "spot": "s6: stone 15, no hammer, up 1, end 4, shot stone Y1 0.9 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 2,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "freeze to our Y1",
+     "kind": "freeze",
+     "wp": 0.6095113122017594,
+     "make": 0.078125,
+     "one_shot_same_throws": 0.5856299507217421,
+     "deep": 0.6015991256063247,
+     "deep_se": 0.021283585254593822,
+     "depth_effect": 0.015969174884582625,
+     "depth_effect_se": 0.019627615498476313
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (tight)",
+     "kind": "guard",
+     "wp": 0.605623138064053,
+     "make": 0.421875,
+     "one_shot_same_throws": 0.5637012764706726,
+     "deep": 0.5921977717068909,
+     "deep_se": 0.02147787091892831,
+     "depth_effect": 0.028496495236218278,
+     "depth_effect_se": 0.02200685963066594,
+     "deep_gap": -0.00940135389943376,
+     "deep_gap_se": 0.02167610049645703,
+     "one_shot_gap": -0.021928674251069414
+    }
+   ],
+   "secs": 38.0
+  },
+  {
+   "spot": "s7: stone 14, hammer, down 1, end 7, shot stone B1 1.7 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 3,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the top four-foot",
+     "kind": "draw",
+     "wp": 0.5035334567253205,
+     "make": 0.09375,
+     "one_shot_same_throws": 0.4968743317043462,
+     "deep": 0.5479188128141128,
+     "deep_se": 0.03281342521760373,
+     "depth_effect": 0.0510444811097666,
+     "depth_effect_se": 0.033228159333552554
+    },
+    {
+     "role": "best guard our B1",
+     "name": "guard our B1 (medium)",
+     "kind": "guard",
+     "wp": 0.4467686612446585,
+     "make": 0.4765625,
+     "one_shot_same_throws": 0.438417533385698,
+     "deep": 0.4782219414789641,
+     "deep_se": 0.02888326304012759,
+     "depth_effect": 0.039804408093266117,
+     "depth_effect_se": 0.030207567381865752,
+     "deep_gap": -0.06969687133514868,
+     "deep_gap_se": 0.03249460849236208,
+     "one_shot_gap": -0.05845679831864821
+    }
+   ],
+   "secs": 116.9
+  },
+  {
+   "spot": "s8: stone 15, no hammer, up 1, end 6, shot stone Y1 1.2 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 2,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the button",
+     "kind": "draw",
+     "wp": 0.6240052792923724,
+     "make": 0.2421875,
+     "one_shot_same_throws": 0.6788076292858098,
+     "deep": 0.6623758957062995,
+     "deep_se": 0.03414766604867163,
+     "depth_effect": -0.016431733579510388,
+     "depth_effect_se": 0.03337734092274788
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (medium)",
+     "kind": "guard",
+     "wp": 0.5744836012192821,
+     "make": 0.484375,
+     "one_shot_same_throws": 0.6349142982893905,
+     "deep": 0.5635830924460844,
+     "deep_se": 0.040121519785185265,
+     "depth_effect": -0.07133120584330614,
+     "depth_effect_se": 0.041130514947651686,
+     "deep_gap": -0.09879280326021515,
+     "deep_gap_se": 0.043882728348160455,
+     "one_shot_gap": -0.0438933309964194
+    }
+   ],
+   "secs": 41.7
+  },
+  {
+   "spot": "s9: stone 13, no hammer, down 1, end 3, shot stone Y1 0.6 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 4,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the top twelve-foot",
+     "kind": "draw",
+     "wp": 0.41895031311509606,
+     "make": 0.171875,
+     "one_shot_same_throws": 0.4205704433841849,
+     "deep": 0.4144300211346342,
+     "deep_se": 0.021051594241909714,
+     "depth_effect": -0.006140422249550775,
+     "depth_effect_se": 0.02079117610757893
+    },
+    {
+     "role": "best guard our Y1",
+     "name": "guard our Y1 (medium)",
+     "kind": "guard",
+     "wp": 0.4184383171072924,
+     "make": 0.4921875,
+     "one_shot_same_throws": 0.41600591207203025,
+     "deep": 0.4062679064376993,
+     "deep_se": 0.018452579194342074,
+     "depth_effect": -0.009738005634330962,
+     "depth_effect_se": 0.017618621685769966,
+     "deep_gap": -0.008162114696934855,
+     "deep_gap_se": 0.021994340099474395,
+     "one_shot_gap": -0.004564531312154667
+    }
+   ],
+   "secs": 145.2
+  },
+  {
+   "spot": "s10: stone 14, hammer, tied, end 3, shot stone B1 1.4 ft out",
+   "note": "textbook: guard your shot stone",
+   "depth": 3,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "freeze to our B1",
+     "kind": "freeze",
+     "wp": 0.6024861076733059,
+     "make": 0.109375,
+     "one_shot_same_throws": 0.606134482484254,
+     "deep": 0.6141837769931312,
+     "deep_se": 0.0188441436240159,
+     "depth_effect": 0.008049294508877272,
+     "depth_effect_se": 0.01778880939433765
+    },
+    {
+     "role": "best guard our B1",
+     "name": "guard our B1 (medium)",
+     "kind": "guard",
+     "wp": 0.5925425698765546,
+     "make": 0.453125,
+     "one_shot_same_throws": 0.5881782056121441,
+     "deep": 0.6062322083481426,
+     "deep_se": 0.015907519182309694,
+     "depth_effect": 0.018054002735998564,
+     "depth_effect_se": 0.015448794258091347,
+     "deep_gap": -0.007951568644988485,
+     "deep_gap_se": 0.015414031659717133,
+     "one_shot_gap": -0.017956276872109777
+    }
+   ],
+   "secs": 140.7
+  }
+ ]
+}

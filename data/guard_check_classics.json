@@ -1,0 +1,172 @@
+{
+ "skill": [
+  6,
+  6,
+  6
+ ],
+ "ice": [
+  18,
+  25,
+  34,
+  0
+ ],
+ "depth": 0,
+ "trajectories": 48,
+ "spots": [
+  {
+   "spot": "c03 Build the centre without hammer (stone 3)",
+   "note": "textbook: build the centre",
+   "depth": 4,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the button",
+     "kind": "draw",
+     "wp": 0.568388321150406,
+     "make": 0.15625,
+     "one_shot_same_throws": 0.5688123447903208,
+     "deep": 0.5705835913107582,
+     "deep_se": 0.0035586713228210605,
+     "depth_effect": 0.0017712465204373525,
+     "depth_effect_se": 0.0033631148013162256
+    },
+    {
+     "role": "best centre guard",
+     "name": "tight centre guard",
+     "kind": "guard",
+     "wp": 0.5641881926695063,
+     "make": 0.1796875,
+     "one_shot_same_throws": 0.5630813547172847,
+     "deep": 0.5601955556569839,
+     "deep_se": 0.0035366469803174154,
+     "depth_effect": -0.002885799060300893,
+     "depth_effect_se": 0.0034625498161672563,
+     "deep_gap": -0.010388035653774323,
+     "deep_gap_se": 0.0046558871561988464,
+     "one_shot_gap": -0.005730990073036078
+    },
+    {
+     "role": "best come around",
+     "name": "come around Y1 to the top twelve-foot",
+     "kind": "come-around",
+     "wp": 0.566770288715068,
+     "make": 0.1328125,
+     "one_shot_same_throws": 0.566383253307769,
+     "deep": 0.5656450615495415,
+     "deep_se": 0.003697907539256895,
+     "depth_effect": -0.0007381917582273967,
+     "depth_effect_se": 0.0034948434093809645,
+     "deep_gap": -0.004938529761216601,
+     "deep_gap_se": 0.004333701554372353,
+     "one_shot_gap": -0.0024290914825518518
+    }
+   ],
+   "secs": 267.8
+  },
+  {
+   "spot": "c11 Must steal: stack the centre (stone 3)",
+   "note": "textbook: stack a second centre guard",
+   "depth": 4,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the button",
+     "kind": "draw",
+     "wp": 0.31268324934937464,
+     "make": 0.1484375,
+     "one_shot_same_throws": 0.31346809402103853,
+     "deep": 0.30856166763532256,
+     "deep_se": 0.008281406576123144,
+     "depth_effect": -0.004906426385715974,
+     "depth_effect_se": 0.008084041417472362
+    },
+    {
+     "role": "best centre guard",
+     "name": "tight centre guard",
+     "kind": "guard",
+     "wp": 0.2982396490128353,
+     "make": 0.1953125,
+     "one_shot_same_throws": 0.2958882603497235,
+     "deep": 0.2952136316173206,
+     "deep_se": 0.007177039910101094,
+     "depth_effect": -0.0006746287324029149,
+     "depth_effect_se": 0.006954747329008288,
+     "deep_gap": -0.013348036018001982,
+     "deep_gap_se": 0.008148619539634519,
+     "one_shot_gap": -0.01757983367131504
+    }
+   ],
+   "secs": 175.1
+  },
+  {
+   "spot": "c20 Come around for shot (stone 8)",
+   "note": "textbook: come around your own centre guard",
+   "depth": 4,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "tap back Y2",
+     "kind": "tap",
+     "wp": 0.35072812434273654,
+     "make": 0.4140625,
+     "one_shot_same_throws": 0.34798164411839666,
+     "deep": 0.36359812098555566,
+     "deep_se": 0.007692629941935857,
+     "depth_effect": 0.015616476867159107,
+     "depth_effect_se": 0.006497709935955672
+    },
+    {
+     "role": "best come around",
+     "name": "come around B1 to the top eight-foot",
+     "kind": "come-around",
+     "wp": 0.3320592877008312,
+     "make": 0.1328125,
+     "one_shot_same_throws": 0.32983060889579074,
+     "deep": 0.32701270505475244,
+     "deep_se": 0.00599013606672485,
+     "depth_effect": -0.002817903841038307,
+     "depth_effect_se": 0.005607481944231748,
+     "deep_gap": -0.03658541593080326,
+     "deep_gap_se": 0.008240985146444883,
+     "one_shot_gap": -0.018151035222605843
+    }
+   ],
+   "secs": 227.7
+  },
+  {
+   "spot": "c23 Guard your shot stone (stone 14)",
+   "note": "textbook: guard your shot stone",
+   "depth": 3,
+   "calls": [
+    {
+     "role": "AI's call",
+     "name": "draw to the top four-foot",
+     "kind": "draw",
+     "wp": 0.6408073474078134,
+     "make": 0.328125,
+     "one_shot_same_throws": 0.6396310441941965,
+     "deep": 0.6379167378086362,
+     "deep_se": 0.01996822402619206,
+     "depth_effect": -0.0017143063855601496,
+     "depth_effect_se": 0.0191872773145939
+    },
+    {
+     "role": "best centre guard",
+     "name": "tight centre guard",
+     "kind": "guard",
+     "wp": 0.6096098233260898,
+     "make": 0.265625,
+     "one_shot_same_throws": 0.6048313507812836,
+     "deep": 0.6505890097933874,
+     "deep_se": 0.015825201235147822,
+     "depth_effect": 0.045757659012103685,
+     "depth_effect_se": 0.01571536646055399,
+     "deep_gap": 0.012672271984751043,
+     "deep_gap_se": 0.019935171148165128,
+     "one_shot_gap": -0.034799693412912794
+    }
+   ],
+   "secs": 328.6
+  }
+ ]
+}

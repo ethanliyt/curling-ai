@@ -1,0 +1,51 @@
+skill [6, 6, 6], ice [18, 25, 34, 0], depth 4, 48 trajectories
+
+Stone 1, no hammer, tied 0-0, end 1 (elite: centre guard 75-100%)
+  AI's call          draw to the top twelve-foot                  one-shot  48.1%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  48.0%  (-0.1 vs the AI's call)
+  best corner guard  tight corner guard (right)                   one-shot  47.9%  (-0.2 vs the AI's call)
+  AI's call          one-shot  48.1%  deep  47.8% ±0.2  depth effect -0.3 ±0.2
+  best centre guard  one-shot  48.0%  deep  47.6% ±0.2  depth effect -0.4 ±0.2  | vs the AI's call: one-shot -0.1, deep -0.2 ±0.2
+  best corner guard  one-shot  47.9%  deep  47.7% ±0.2  depth effect -0.2 ±0.2  | vs the AI's call: one-shot -0.1, deep -0.1 ±0.2
+
+Stone 1, no hammer, tied 3-3, end 5 (elite: centre guard)
+  AI's call          draw to the top twelve-foot                  one-shot  46.6%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  46.5%  (-0.1 vs the AI's call)
+  best corner guard  tight corner guard (right)                   one-shot  46.3%  (-0.3 vs the AI's call)
+  AI's call          one-shot  46.5%  deep  46.3% ±0.2  depth effect -0.3 ±0.2
+  best centre guard  one-shot  46.4%  deep  45.8% ±0.3  depth effect -0.6 ±0.3  | vs the AI's call: one-shot -0.1, deep -0.5 ±0.2
+  best corner guard  one-shot  46.3%  deep  46.2% ±0.3  depth effect -0.1 ±0.2  | vs the AI's call: one-shot -0.2, deep -0.1 ±0.2
+
+Stone 1, no hammer, up 1, two ends left (elite: guard 76-84%)
+  AI's call          draw to the top twelve-foot                  one-shot  62.4%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  62.3%  (-0.1 vs the AI's call)
+  best corner guard  tight corner guard (right)                   one-shot  62.1%  (-0.3 vs the AI's call)
+  AI's call          one-shot  62.3%  deep  62.2% ±0.3  depth effect -0.1 ±0.3
+  best centre guard  one-shot  62.2%  deep  61.5% ±0.3  depth effect -0.6 ±0.3  | vs the AI's call: one-shot -0.2, deep -0.7 ±0.3
+  best corner guard  one-shot  62.1%  deep  61.9% ±0.3  depth effect -0.2 ±0.3  | vs the AI's call: one-shot -0.2, deep -0.3 ±0.3
+
+Stone 2, hammer, tied, end 1, facing a centre guard (elite: draw ~60%, corner guard 16-24%)
+  AI's call          draw to the left four-foot                   one-shot  51.9%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  51.0%  (-0.9 vs the AI's call)
+  best corner guard  tight corner guard (left)                    one-shot  51.1%  (-0.8 vs the AI's call)
+  AI's call          one-shot  51.8%  deep  51.8% ±0.2  depth effect -0.1 ±0.2
+  best centre guard  one-shot  50.9%  deep  51.1% ±0.3  depth effect +0.2 ±0.3  | vs the AI's call: one-shot -1.0, deep -0.7 ±0.3
+  best corner guard  one-shot  51.0%  deep  51.2% ±0.2  depth effect +0.2 ±0.2  | vs the AI's call: one-shot -0.9, deep -0.6 ±0.3
+
+Stone 2, hammer, tied, end 1, facing a stone at the top of the house (elite: corner guard or draw)
+  AI's call          tap back Y1                                  one-shot  51.7%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  50.6%  (-1.1 vs the AI's call)
+  best corner guard  tight corner guard (left)                    one-shot  50.7%  (-1.0 vs the AI's call)
+  AI's call          one-shot  51.6%  deep  51.6% ±0.3  depth effect +0.1 ±0.2
+  best centre guard  one-shot  50.5%  deep  50.4% ±0.2  depth effect -0.1 ±0.2  | vs the AI's call: one-shot -1.1, deep -1.2 ±0.3
+  best corner guard  one-shot  50.6%  deep  50.7% ±0.3  depth effect +0.1 ±0.3  | vs the AI's call: one-shot -1.0, deep -0.9 ±0.3
+
+Stone 2, hammer, down 2, three ends left, facing a centre guard (elite: guard 72-91%)
+  AI's call          draw to the right four-foot                  one-shot  28.9%  (+0.0 vs the AI's call)
+  best centre guard  tight centre guard                           one-shot  27.7%  (-1.2 vs the AI's call)
+  best corner guard  tight corner guard (left)                    one-shot  27.8%  (-1.0 vs the AI's call)
+  AI's call          one-shot  28.9%  deep  28.5% ±0.4  depth effect -0.4 ±0.4
+  best centre guard  one-shot  27.6%  deep  27.4% ±0.3  depth effect -0.2 ±0.3  | vs the AI's call: one-shot -1.3, deep -1.1 ±0.3
+  best corner guard  one-shot  27.7%  deep  27.5% ±0.3  depth effect -0.2 ±0.3  | vs the AI's call: one-shot -1.2, deep -1.0 ±0.3
+
+wrote /Users/ethanliyt/Library/Application Support/Claude/scratch-workspaces/77a8784e-52ae-42d6-b42e-f8938e8729c8/06f88a99-9105-4941-a8cf-87e6b02aff65/scratch-2026-12-09-5996ef/data/guard_check.json

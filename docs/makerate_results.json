@@ -1,0 +1,23 @@
+[
+ {
+  "call": "hit Y2 and stay (control weight)",
+  "game": 0.66,
+  "game_se": 0.03349626844888845,
+  "replica": 0.6983333333333334,
+  "n": 200
+ },
+ {
+  "call": "draw to the button",
+  "game": 0.625,
+  "game_se": 0.03423265984407288,
+  "replica": 0.6176666666666667,
+  "n": 200
+ },
+ {
+  "call": "freeze to their Y2",
+  "game": 0.33,
+  "game_se": 0.0332490601370926,
+  "replica": 0.3393333333333333,
+  "n": 200
+ }
+]

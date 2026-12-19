@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skill match: set Chess On Ice to play like your team</title>
+<style>
+  .viz-root {
+    color-scheme: light;
+    --surface-0: #f6f6f4;
+    --surface-1: #ffffff;
+    --border: #e2e2de;
+    --text-primary: #191919;
+    --text-secondary: #666666;
+    --accent: #257de0;
+    --pick: #191919;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:where(:not([data-theme="light"])) .viz-root {
+      color-scheme: dark;
+      --surface-0: #111111;
+      --surface-1: #191919;
+      --border: #333333;
+      --text-primary: #efefef;
+      --text-secondary: #9c9c9c;
+      --accent: #338ced;
+      --pick: #efefef;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+  .viz-root { background: var(--surface-0); color: var(--text-primary); min-height: 100vh; padding: 24px; }
+  main { max-width: 1040px; margin: 0 auto; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  h2 { font-size: 16px; margin: 0 0 10px; }
+  p.lead, .muted { color: var(--text-secondary); }
+  p.lead { margin: 0 0 20px; max-width: 760px; }
+  .grid { display: grid; grid-template-columns: minmax(300px, 380px) 1fr; gap: 16px; align-items: start; }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+  .card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+  label.q { display: block; font-weight: 600; margin: 14px 0 6px; }
+  label.q:first-of-type { margin-top: 0; }
+  .row { display: flex; align-items: center; gap: 10px; }
+  input[type=range] { flex: 1; accent-color: var(--accent); }
+  output { min-width: 52px; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+  select { width: 100%; padding: 6px; border-radius: 6px; border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); }
+  .skip { font-weight: 400; color: var(--text-secondary); font-size: 12px; margin-left: 6px; }
+  .settings { display: grid; grid-template-columns: auto 1fr; gap: 4px 14px; margin: 8px 0 12px; }
+  .settings dt { color: var(--text-secondary); }
+  .settings dd { margin: 0; font-weight: 600; }
+  table.cmp { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  table.cmp th, table.cmp td { text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--border); }
+  table.cmp th:first-child, table.cmp td:first-child { text-align: left; }
+  table.cmp th { color: var(--text-secondary); font-weight: 500; }
+  .alts { margin-top: 12px; font-size: 13px; }
+  .alts li { margin: 3px 0; }
+  .heat-wrap { margin-top: 16px; }
+  .tabs { display: flex; gap: 6px; margin-bottom: 10px; flex-wrap: wrap; }
+  .tabs button { border: 1px solid var(--border); background: var(--surface-1); color: var(--text-primary); border-radius: 16px; padding: 4px 12px; cursor: pointer; font: inherit; }
+  .tabs button[aria-pressed=true] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+  table.heat { border-collapse: separate; border-spacing: 2px; font-variant-numeric: tabular-nums; font-size: 12px; }
+  table.heat th { color: var(--text-secondary); font-weight: 500; padding: 2px 6px; white-space: nowrap; }
+  table.heat th.rowh { text-align: right; }
+  table.heat td { width: 52px; height: 30px; text-align: center; border-radius: 4px; cursor: default; position: relative; }
+  table.heat td.pick { outline: 2px solid var(--pick); outline-offset: 1px; font-weight: 700; }
+  .axis-note { color: var(--text-secondary); font-size: 12px; margin: 6px 0 0; }
+  #tip { position: fixed; pointer-events: none; background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+         border-radius: 8px; padding: 8px 10px; font-size: 12px; box-shadow: 0 4px 14px rgba(0,0,0,.15); display: none; max-width: 280px; z-index: 5; }
+  .how { margin-top: 16px; }
+  .how ol { margin: 6px 0 0 18px; padding: 0; }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<main>
+  <h1>Skill match</h1>
+  <p class="lead">Enter how your real team throws. This finds the Chess On Ice skill settings whose make
+    rates are closest, so the AI's "best call for your skill" is about your team. Every setting was
+    simulated with the same execution and sweeping model the AI plans with, on your ice
+    (<span id="meta"></span>).</p>
+
+  <div class="grid">
+    <section class="card" aria-label="Your team">
+      <h2>Your team, out of 10 shots</h2>
+      <label class="q" for="draw4">Draws to the button that finish in the four-foot</label>
+      <div class="row"><input id="draw4" type="range" min="0" max="10" step="0.5" value="5"><output for="draw4" id="draw4o"></output></div>
+      <label class="q" for="hit">Open hits that take the stone out <span class="skip">(nose hit, normal weight)</span></label>
+      <div class="row"><input id="hit" type="range" min="0" max="10" step="0.5" value="8"><output for="hit" id="hito"></output></div>
+      <label class="q" for="guard">Centre guards that end up usable
+        <span class="skip"><input type="checkbox" id="useGuard"> count this</span></label>
+      <div class="row"><input id="guard" type="range" min="0" max="10" step="0.5" value="7"><output for="guard" id="guardo"></output></div>
+      <label class="q" for="sweep">Sweepers: how far can they carry a light draw?</label>
+      <select id="sweep"></select>
+      <p class="muted" style="font-size:12px;margin:10px 0 0">Use practice or game numbers over at least 20 shots
+        if you have them; "in the four-foot" counts a stone touching it.</p>
+    </section>
+
+    <section class="card" aria-live="polite">
+      <h2>Set your team to</h2>
+      <dl class="settings" id="best"></dl>
+      <table class="cmp" id="cmp"></table>
+      <div class="alts"><span class="muted">Also close:</span><ul id="alts"></ul></div>
+    </section>
+  </div>
+
+  <section class="card heat-wrap">
+    <h2 id="heatTitle"></h2>
+    <div class="tabs" role="group" aria-label="Measure">
+      <button data-m="draw4" aria-pressed="true">Draw in the four-foot</button>
+      <button data-m="house" aria-pressed="false">Draw in the house</button>
+      <button data-m="guard" aria-pressed="false">Usable centre guard</button>
+      <button data-m="hit" aria-pressed="false">Open hit</button>
+      <button data-m="stay" aria-pressed="false">Hit and stay in the house</button>
+    </div>
+    <div style="overflow-x:auto"><table class="heat" id="heat"></table></div>
+    <p class="axis-note">Rows: line setting (7 of 8 throws within this much of the broom). Columns: weight setting.
+      Cells: % made at the sweeper strength chosen above. The outlined cell is your match.</p>
+  </section>
+
+  <section class="card how">
+    <h2>Setting it in the game</h2>
+    <ol>
+      <li>On the start screen, set your team's skill to <b>CUSTOM</b>.</li>
+      <li>Set <b>Line</b>, <b>Weight</b> and <b>Sweeper strength</b> to the values above (Yellow is your team in Play vs AI).</li>
+      <li>Do the same for the opponent if you want the AI to play like a team you know.</li>
+    </ol>
+  </section>
+</main>
+</div>
+<div id="tip" role="tooltip"></div>
+<script>
+const T = /*__TABLE__*/null;
+const RAMP = ["#cce3fd","#b6d5f8","#9dc8f7","#84b9f3","#6aabf1","#519ced","#338ced","#257de0","#2370cd","#1b64be","#1757ac","#0f4a96","#0e3d7e"];
+const NAMES = {draw4: "Draws in the four-foot", house: "Draws in the house", guard: "Usable centre guards",
+               hit: "Open hits made", stay: "Hit and stay in the house"};
+const SWEEP_TEXT = {2: "10 ft or more (strong sweepers)", 4: "about 6 ft", 5: "about 4 ft", 7: "2 ft or less"};
+const short = s => s.replace(" of broom", "").replace("±", "±");
+const $ = id => document.getElementById(id);
+let measure = "draw4";
+
+const dark = () => matchMedia("(prefers-color-scheme: dark)").matches &&
+                   document.documentElement.dataset.theme !== "light";
+function cellColor(v) {
+  const k = Math.round(Math.max(0, Math.min(1, v)) * (RAMP.length - 1));
+  return dark() ? RAMP[RAMP.length - 1 - k] : RAMP[k];
+}
+function inkFor(hex) {
+  const n = parseInt(hex.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+  const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
+  return lum > 0.6 ? "#191919" : "#ffffff";
+}
+function rows(sweep) { return T.rows.filter(r => r.sweep === sweep); }
+
+function match() {
+  const sweep = +$("sweep").value;
+  const want = {draw4: +$("draw4").value / 10, hit: +$("hit").value / 10};
+  if ($("useGuard").checked) want.guard = +$("guard").value / 10;
+  const scored = rows(sweep).map(r => {
+    let e = 0;
+    for (const k in want) e += (k === "guard" ? 0.5 : 1) * (r[k] - want[k]) ** 2;
+    return {r, e};
+  }).sort((a, b) => a.e - b.e);
+  return {sweep, want, scored};
+}
+
+function render() {
+  for (const id of ["draw4", "hit", "guard"]) $(id + "o").textContent = (+$(id).value).toFixed(1).replace(".0", "") + " / 10";
+  $("guard").disabled = !$("useGuard").checked;
+  const {sweep, want, scored} = match();
+  const best = scored[0].r;
+  const preset = best.line === best.weight && best.weight === sweep ? T.presets[sweep] : null;
+  $("best").innerHTML =
+    `<dt>Line</dt><dd>${T.line_labels[best.line]}</dd>` +
+    `<dt>Weight</dt><dd>${T.weight_labels[best.weight]}</dd>` +
+    `<dt>Sweeper strength</dt><dd>${T.sweep_labels[sweep]}</dd>` +
+    (preset ? `<dt>Preset</dt><dd>${preset} (same as these three)</dd>` : "");
+  const keys = ["draw4", "house", "guard", "hit", "stay"];
+  $("cmp").innerHTML = `<tr><th>Shot</th><th>Your team</th><th>These settings</th></tr>` + keys.map(k =>
+    `<tr><td>${NAMES[k]}</td><td>${k in want ? (100 * want[k]).toFixed(0) + "%" : "–"}</td>` +
+    `<td>${(100 * best[k]).toFixed(0)}%</td></tr>`).join("");
+  $("alts").innerHTML = scored.slice(1, 4).map(({r}) =>
+    `<li>Line ${short(T.line_labels[r.line])}, weight ${short(T.weight_labels[r.weight])}: ` +
+    `four-foot ${(100 * r.draw4).toFixed(0)}%, hits ${(100 * r.hit).toFixed(0)}%</li>`).join("");
+  renderHeat(sweep, best);
+}
+
+function renderHeat(sweep, best) {
+  $("heatTitle").textContent = `${NAMES[measure]}, % by line and weight (sweepers: ${SWEEP_TEXT[sweep]})`;
+  const grid = {};
+  for (const r of rows(sweep)) grid[r.line + "," + r.weight] = r;
+  let h = "<tr><th></th>" + T.weight_labels.map(w => `<th>${w.split(",")[0].replace(" foot draw", " ft")}</th>`).join("") + "</tr>";
+  for (let li = 0; li < 9; li++) {
+    h += `<tr><th class="rowh">${short(T.line_labels[li])}</th>`;
+    for (let wi = 0; wi < 9; wi++) {
+      const r = grid[li + "," + wi], v = r[measure], bg = cellColor(v);
+      const pick = r.line === best.line && r.weight === best.weight ? " pick" : "";
+      h += `<td class="c${pick}" data-l="${li}" data-w="${wi}" style="background:${bg};color:${inkFor(bg)}">${(100 * v).toFixed(0)}</td>`;
+    }
+    h += "</tr>";
+  }
+  $("heat").innerHTML = h;
+}
+
+function tipFor(td) {
+  const r = rows(+$("sweep").value).find(x => x.line === +td.dataset.l && x.weight === +td.dataset.w);
+  return `<b>Line ${short(T.line_labels[r.line])} · weight ${short(T.weight_labels[r.weight])}</b><br>` +
+    ["draw4", "house", "guard", "hit", "stay"].map(k => `${NAMES[k]}: ${(100 * r[k]).toFixed(0)}%`).join("<br>");
+}
+
+function init() {
+  $("meta").textContent = `curl ${T.ice[0] / 4} ft, hog-to-hog ${(12 + 0.1 * T.ice[1]).toFixed(1)} s, ` +
+    `${T.n} throws per shot and setting, ${T.made}`;
+  $("sweep").innerHTML = T.sweeps.map(s => `<option value="${s}">${SWEEP_TEXT[s]} (game: ${T.sweep_labels[s]})</option>`).join("");
+  $("sweep").value = "4";
+  for (const id of ["draw4", "hit", "guard", "useGuard", "sweep"]) $(id).addEventListener("input", render);
+  document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
+    measure = b.dataset.m;
+    document.querySelectorAll(".tabs button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    render();
+  }));
+  const tip = $("tip");
+  $("heat").addEventListener("mousemove", e => {
+    const td = e.target.closest("td.c");
+    if (!td) { tip.style.display = "none"; return; }
+    tip.innerHTML = tipFor(td);
+    tip.style.display = "block";
+    tip.style.left = Math.min(e.clientX + 14, innerWidth - 300) + "px";
+    tip.style.top = (e.clientY + 14) + "px";
+  });
+  $("heat").addEventListener("mouseleave", () => tip.style.display = "none");
+  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);
+  render();
+}
+if (T) init(); else document.querySelector("main").insertAdjacentHTML("beforeend",
+  "<p>No data yet: run <code>.venv/bin/python -m engine.skillmatch</code>.</p>");
+</script>
+</body>
+</html>
