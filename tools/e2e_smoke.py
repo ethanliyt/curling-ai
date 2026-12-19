@@ -29,7 +29,6 @@ sys.path.insert(0, str(ROOT))
 from engine.bridge_client import BridgeClient, BridgeClosed  # noqa: E402
 from engine.server import Engine  # noqa: E402
 
-S = Path(tempfile.mkdtemp(prefix="curling_e2e_"))        # this run's logs
 SPEED = 4.0
 HUMAN, AI = 0, 1
 CALLS = [  # your calls, by stone number (the game throws them with your team's error)
@@ -144,6 +143,8 @@ class Script:
 
 
 def main() -> int:
+    S = Path(tempfile.mkdtemp(prefix="curling_e2e_"))      # this run's logs (made here, not at
+    # import: every search worker imports this file again)
     app = Path(sys.argv[1])
     port = int(sys.argv[2]) if len(sys.argv) > 2 else 47397
     exe = next((app / "Contents" / "MacOS").iterdir())

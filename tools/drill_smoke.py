@@ -30,7 +30,6 @@ from engine import drills  # noqa: E402
 from engine.bridge_client import BridgeClient  # noqa: E402
 from engine.server import Engine, start_drills  # noqa: E402
 
-S = Path(tempfile.mkdtemp(prefix="curling_drill_"))      # this run's logs and the stats copy
 CALL = {"broom_x": -3.0, "weight": 13, "handle": "CCW", "line_tol": 0, "weight_tol": 0}
 
 
@@ -39,6 +38,8 @@ class Stop(BaseException):
 
 
 def main() -> int:
+    S = Path(tempfile.mkdtemp(prefix="curling_drill_"))      # this run's logs (made here, not at
+    # import: every search worker imports this file again)
     app, port = Path(sys.argv[1]), int(sys.argv[2]) if len(sys.argv) > 2 else 47398
     exe = next((app / "Contents" / "MacOS").iterdir())
     plog = S / "drill_player.log"
