@@ -49,6 +49,40 @@ To watch the AI play itself, double-click **`Watch AI Demo.command`**. Options: 
 `--think 8` (seconds per AI decision), `--delay 2.5` (how long the AI's call stays in the game's
 controls before it throws), `--auto-sweep` (sweep your draws for you so you can focus on calls).
 
+## Game summary
+
+When a game against the AI ends, a **game summary** opens in your browser by itself (the coach panel says
+so). To see the summary of your latest game again, double-click **`Game Summary.command`**, or for any game:
+
+```bash
+.venv/bin/python -m engine.summary data/games/game_XXXX.jsonl --open
+```
+
+It is built from the game's log alone, so it takes a few seconds and no heavy computing (fine on
+battery). The page is saved next to the log as `game_XXXX.summary.html`. It shows:
+
+- **Rules for your next game**: what repeats in your own calls, each with the stones it comes from: the
+  type of shot ("look for the draw before you call the hit"), where in the end your costly calls come
+  (with or without the hammer; stones 1–5, 6–11, 12–16), your broom against the coach's line, the weight,
+  the miss side, blocked paths and the free-guard rules. A rule needs the same pattern at least twice, or
+  one call that cost 7% or more. Below it, the same rules across your last 5 games.
+- **Your calls and the AI's**: your *own* call on a stone is the first one you set, before the coach
+  showed an answer; it is graded apart from what you *threw*, which may be that call, the same shot with
+  the broom or weight moved after the coach's read, a different shot, or an AI card you loaded. The grades
+  are the ones the coach gave when you pressed L, so a stone thrown without L has none.
+- **Line and weight**: for calls lined up on a stone (come-arounds, freezes, hits, taps), how far your
+  first broom was from the coach's line and which way (narrow = not enough ice, wide = too much), what you
+  threw, and every time you re-set the broom after a read (toward the coach's line or away from it); draw
+  weight against the weight the call needed, the hit weights you choose, and the miss sides the coach
+  preferred.
+- **Undo**: presses, how many of your stones (and the AI's) were thrown again, ends replayed, and whether
+  a retake kept the call or changed it.
+- **Stone by stone**: every stone with your own call as the coach read it, its grade, the coach's better
+  call, and what you threw.
+
+For a deeper regrade of every stone with a fresh search (about 10 minutes of heavy computing, so plug
+the Mac in first), there is still `.venv/bin/python -m engine.review data/games/game_XXXX.jsonl`.
+
 ## Drills
 
 Double-click **`Drills.command`** (with the game window closed). It opens the game, starts a drill
@@ -169,6 +203,8 @@ rule), the overlay asks whether to remove its stone and restore, or leave everyt
     rule): every decision searched with each one on and off, the calls rescored on new throws
     (`docs/REFINEMENTS.md`).
   - `server.py`, `coach.py`, `feedback.py`: plays the game and generates the coach text.
+  - `summary.py`: the game summary, from the game log (your own calls against the AI's cards, broom and
+    weight habits, Undo counts, rules).
 - `docs/SPEC.md`: everything the engine relies on, traced to the decompiled game.
 
 ## Status
@@ -181,7 +217,7 @@ rule), the overlay asks whether to remove its stone and restore, or leave everyt
 | M3 engine v1, playable AI | done; beat the built-in heuristic policy 13–7 in a test game |
 | M4 in-game coach (hint, quiz, broom/weight feedback, no-tick prompt) | done, visually checked |
 | M5 learned evaluation | round 2 installed 2026-12-10 02:36: 16 models, 1.28M positions on FASRC, with the finer plays (rolls to cover, raises to a spot, splits, ticks) in the candidate set. Fit matches round 1 (win-probability error within ±0.001 at every stage); top call unchanged on 19 of 24 classics, and the changes include corner guards with hammer and centre guards without (`data/strategy_r2_models.json`). Round 1 (2026-12-09 evening, after the sweep fix; lower error than the first set at 14 of 16 stages) is kept in `data/m5_models_new`, the first set (trained under the sweep bug) in `data/models_prev_*`. Head-to-head (2026-12-12, 16 pairs): beats v1 by +2.2 points a game (62% of games); self-play win chances calibrated (`docs/HEADTOHEAD.md`) |
-| M6 post-game review, drills, outcome clouds, skill matching | done: `engine/review.py`, `Drills.command`, X in the game, `dashboard/skill-match.html` |
+| M6 post-game review, drills, outcome clouds, skill matching | done: `engine/review.py`, `Drills.command`, X in the game, `dashboard/skill-match.html`; game summary with rules for your next game (`engine/summary.py`, `Game Summary.command`, 2026-12-29) |
 
 ## Training the learned evaluation on FASRC (M5)
 

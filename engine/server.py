@@ -135,6 +135,7 @@ class Engine:
         self.delivered: dict[tuple, dict] = {}
         self._sweep_model_sent: dict | None = None
         self.backlog: deque = deque()             # messages read ahead while the AI was thinking
+        self.log_path: Path | None = None          # this game's log (set by main): the game summary reads it
 
     def configure(self):
         self.client.send("config", ai_teams=sorted(set(self.ai_teams) | set(self.heuristic_teams)),
@@ -530,6 +531,20 @@ class Engine:
                          self.intent.get(key))
         self.client.send("panel", slot="coach", **coach.feedback_panel(lines))
 
+    def game_summary(self):
+        """Game over in a game you played against the AI: build the game summary page from the log
+        (engine.summary: about a second, no search) and open it in the browser. It runs in its own
+        process, so nothing it does can stop the engine."""
+        if self.log_path is None or self.drills or len(set(self.ai_teams)) != 1:
+            return
+        import subprocess
+        subprocess.Popen([sys.executable, "-m", "engine.summary", str(self.log_path), "--open"], cwd=str(ROOT),
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+        self.client.send("panel", slot="coach", title="Game summary",
+                         lines=["Your game summary is opening in your browser: your own calls against the AI's cards, "
+                                "your broom and weight habits, your Undos, and rules for your next game.",
+                                "<i>To see it again later, double-click Game Summary.command.</i>"])
+
     def handle(self, msg: dict) -> bool:
         """One message from the bridge. True = stop (testing mode: the game is over)."""
         t = msg.get("type")
@@ -575,6 +590,13 @@ class Engine:
             self.game_over = msg
             if self.heuristic_teams:   # testing mode
                 return True
+            if not replayed:
+                try:
+                    self.game_summary()
+                except BridgeClosed:
+                    raise
+                except Exception:       # the summary is a nice-to-have: the engine keeps running
+                    self.report_error("the game summary")
         elif t == "error":
             text = str(msg.get("msg"))
             # "stale ...": a play for a turn that had changed (a retake during the AI's think)
@@ -692,6 +714,7 @@ def main(argv=None) -> int:
                  auto_next_end=(bool(heur) or not humans) and not args.drills,
                  auto_sweep_teams=humans if args.auto_sweep else [], drills=args.drills,
                  drill_set=None if args.drill_set == "all" else args.drill_set)
+    eng.log_path = log
     try:
         hello = client.wait_for("hello", timeout=30)
         if args.drills:

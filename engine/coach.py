@@ -568,7 +568,16 @@ def quiz_panel(sit: Situation, mine: Scored, ranked_others: list[Scored], read: 
                         f"{ODDS_SHOW_PTS}+ points apart (green = better for you, red = worse)</i>")
     return {"title": "Your call, graded",
             "subtitle": situation(sit, team) + f"\nThis end you want: <b>{goal.label}</b>",
-            "verdict": text, "verdict_color": color, "note": "\n".join(note), "cards": cards, "lines": lines}
+            "verdict": text, "verdict_color": color, "note": "\n".join(note), "cards": cards, "lines": lines,
+            "data": quiz_data(mine, best)}
+
+
+def quiz_data(mine: Scored, best: Scored) -> dict:
+    """The grade's exact numbers, for the game log. The overlay ignores this key; engine.summary
+    reads it instead of the rounded numbers on the cards."""
+    top = best if best.wp > mine.wp else mine
+    return {"wp": round(float(mine.wp), 4), "best_wp": round(float(top.wp), 4), "kind": mine.call.kind,
+            "best_kind": best.call.kind, "best_name": best.call.name}
 
 
 def ai_panel(sit: Situation, best: Scored, second: Scored | None) -> dict:

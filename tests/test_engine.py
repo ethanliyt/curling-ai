@@ -872,3 +872,164 @@ def test_no_hint_or_grade_while_stones_move_or_after_the_end(monkeypatch):
         assert searches == [2, 3] and len(recorded) == 1 and eng.client.sent[-1]["title"] == "Your call, graded"
     finally:
         eng.searcher.close()
+
+
+# ---------------------------------------------------------------- game summary (engine.summary)
+
+def test_summary_reads_grades_from_the_coach_panel():
+    """engine.summary takes each grade from the 'Your call, graded' panel in the game log, so it must
+    read the panels coach.quiz_panel sends (close and lopsided games, with and without the exact
+    numbers in `data`), and tell a call's type from the name on a card."""
+    from engine import coach, summary
+    from engine.physics import Ice, Position
+    from engine.search import Situation
+    p = Position()
+    sit = Situation(p.pos, p.alive, 13, 1, 6, (4, 4), (Skill(6, 6, 6), Skill(6, 6, 6)), Ice(18, 25, 34, 0))
+    mine, best = _scored("your call", 0.50, 0.30, weight_tol=0), _scored("tap back B4", 0.56, 0.45, kind="tap")
+    better = _scored("your call", 0.508, 0.3, weight_tol=2)
+    better.miss_gain = 0.008
+    panel = coach.quiz_panel(sit, mine, [best], better_miss=better)
+    g = summary.parse_grade(panel, {"weight": 15})
+    assert g.name == "Inaccuracy" and g.loss == pytest.approx(0.06) and g.costly
+    assert g.best["name"] == "Tap back B4" and g.best["kind"] == "tap" and (g.best["make"], g.mine_make) == (0.45, 0.30)
+    assert set(g.mine_odds) == {"Score 2+", "Take 1", "Blank", "Stolen"} and g.best["call"]["weight"] == 15
+    assert g.miss == ("heavy", pytest.approx(0.008)) and g.goal
+    assert summary.parse_grade(panel, {"weight": 30}) is None        # a panel about another call is not its grade
+    panel.pop("data")                                               # logs before 2026-12-29: the cards alone
+    g = summary.parse_grade(panel)
+    assert g.loss == pytest.approx(0.06) and g.best["kind"] == "tap"
+    lop = coach.quiz_panel(sit, _scored("your call", 0.951, 0.3), [_scored("draw to the button", 0.964, 0.5)])
+    lop.pop("data")                                                 # lopsided: loss risk, to a decimal
+    g = summary.parse_grade(lop)
+    assert (g.name, g.mine_wp, g.best_wp) == ("Inaccuracy", pytest.approx(0.951), pytest.approx(0.964))
+    same = summary.parse_grade(coach.quiz_panel(sit, mine, [_scored("draw to the button", 0.501, 0.5)]))
+    assert same.name == "Excellent call" and not same.costly and same.best is None
+    for name, kind in (("Hit B1 and stay (peel weight)", "hit"), ("Double: B1 and B2 (peel weight)", "double"),
+                       ("Raise takeout: our Y5 onto B3 (peel weight)", "runback"), ("Raise our Y3 to the button (draw weight)", "raise"),
+                       ("Peel the guard B3", "peel"), ("Clear our guard Y2", "peel"), ("Medium centre guard", "guard"),
+                       ("Draw behind Y4 to the top four-foot", "come-around"), ("Tap back B1", "tap"),
+                       ("Split: our Y2 and the shooter both into the house (tap weight)", "split"), ("Freeze to our Y6", "freeze"),
+                       ("Throw it through (keep it clean)", "throwaway"), ("Draw to the button", "draw")):
+        assert summary.kind_of(name) == kind, name
+
+
+def _summary_log(tmp_path, flag_undo: bool = True):
+    """A short game log: an own call the coach marks down, then its card loaded and thrown; an own
+    call thrown, taken back and thrown again; then the AI's stone and yours taken back and a different
+    call thrown. `flag_undo=False` writes it the way logs before 2026-12-12 did (Undo not flagged)."""
+    import json
+
+    from engine import coach
+    recs = []
+    rec = lambda d, **m: recs.append({"dir": d, "t": 0, "msg": m})                           # noqa: E731
+
+    def state(stones, shot, retake=False):
+        m = {"type": "state", "reason": "rock_in_hack", "state": _bridge_state(stones, shot, end=0)}
+        if flag_undo:
+            m["retake"] = retake
+        recs.append({"dir": "in", "t": 0, "msg": m})
+
+    def graded(weight, verdict, win, better=None):
+        cards = [{"tag": "yours", "headline": "Your call", "detail": f"“{coach.GAME_WEIGHT_LABELS[weight]}”",
+                  "win": win, "make": 0.3, "outcomes": []}]
+        if better:
+            cards.append({"tag": "better", "name": better[0], "headline": better[0], "win": better[1], "make": 0.5,
+                          "outcomes": [], "apply": better[2]})
+        rec("out", cmd="panel", slot="coach", title="Your call, graded", verdict=verdict, cards=cards)
+
+    ctrl = lambda bx, w: {"broom_x": bx, "broom_y": 0.0, "weight": w, "handle": "CCW", "line_tol": 0, "weight_tol": 1}   # noqa: E731
+    card = {"broom_x": -4.5, "weight": 5, "handle": "CCW", "line_tol": 0, "weight_tol": 1}
+    two = {0: (0.0, 12.0), 8: (1.0, 2.0)}
+    state({}, 0)
+    rec("in", type="ui", action="lock_call", controls=ctrl(-4.4, 15), state=_bridge_state({}, 0, end=0))
+    rec("in", type="ui", action="cloud", state=_bridge_state({}, 0, end=0))          # answered after the grade, in order
+    graded(15, "Inaccuracy: costs 5% win chance", 0.45, ("Medium centre guard", 0.50, card))
+    rec("out", cmd="panel", slot="coach", title="Where your call ends up")
+    rec("in", type="applied", name="Medium centre guard", call=card)
+    rec("in", type="delivered", end=0, shot=0, team=0, by="human", call=dict(card, broom_y=0.0))
+    rec("out", cmd="panel", slot="coach", title="How that throw went")
+    state({0: (0.0, 12.0)}, 1)
+    rec("in", type="delivered", end=0, shot=1, team=1, by="ai", call=ctrl(1.0, 15))
+    state(two, 2)
+    rec("in", type="ui", action="lock_call", controls=ctrl(-0.5, 30), state=_bridge_state(two, 2, end=0))
+    graded(30, "Excellent call: as good as the best option", 0.52)
+    rec("in", type="delivered", end=0, shot=2, team=0, by="human", call=ctrl(-0.5, 30))
+    state(two, 3)
+    state(two, 2, retake=True)                                      # Undo: your stone back, the same call again
+    rec("in", type="delivered", end=0, shot=2, team=0, by="human", call=ctrl(-0.5, 30))
+    state(two, 3)
+    rec("in", type="delivered", end=0, shot=3, team=1, by="ai", call=ctrl(1.0, 15))
+    state(two, 4)
+    state(two, 3, retake=True)                                      # Undo twice: the AI's stone, then yours
+    state(two, 2, retake=True)
+    rec("in", type="delivered", end=0, shot=2, team=0, by="human", call=ctrl(-0.5, 34))
+    state(two, 3)
+    rec("in", type="delivered", end=0, shot=3, team=1, by="ai", call=ctrl(1.0, 15))
+    log = tmp_path / ("game_flag.jsonl" if flag_undo else "game_old.jsonl")
+    log.write_text("\n".join(json.dumps(r) for r in recs))
+    return log
+
+
+@pytest.mark.parametrize("flag_undo", [True, False])
+def test_summary_tells_own_calls_from_cards_and_counts_undo(tmp_path, flag_undo):
+    from engine import summary
+    g = summary.scan(_summary_log(tmp_path, flag_undo))
+    assert (g.undo_presses, g.extra_throws, g.ai_throws - g.ai_kept) == (3, 2, 1)
+    assert [(r["from"], r["to"], r["n"]) for r in g.undo_runs] == [(2, 2, 1), (3, 2, 2)]
+    a, b = summary.decisions(g)
+    # stone 1: your own call was graded first, then the coach's card was loaded and thrown as it was
+    assert (a.source, a.card, a.n_l, a.retakes) == ("card", "Medium centre guard", 1, 0)
+    assert a.g.name == "Inaccuracy" and a.g.loss == pytest.approx(0.05) and a.thrown_loss == 0.0
+    assert a.first.weight == 15 and a.thrown.weight == 5 and a.first.read is not None
+    # stone 3: thrown three times in the same position; your own call is still the first one set
+    assert (b.source, b.retakes, b.retake_changed, b.n_l) == ("native", 2, True, 1)
+    assert b.first.weight == 30 and b.g.name == "Excellent call" and b.thrown.weight == 34
+    assert b.change in ("tuned", "switched") and len(b.trail) == 2
+    t = summary.tally([a, b])
+    assert t["source"] == {"card": 1, "native": 1} and t["graded"] == 2 and t["first_loss"] == pytest.approx(0.05)
+
+
+def test_summary_page_and_rules(tmp_path):
+    """The page is written next to the log, and a rule needs its pattern twice (or one costly call)."""
+    from engine import summary
+    page, text = summary.summarise(_summary_log(tmp_path), games=0)
+    html = page.read_text()
+    assert page.name == "game_flag.summary.html" and "Rules for your next game" in html and "AI card" in html
+    assert "<b>3</b> Undo presses" in html and "Undo ×3" in text
+
+    def decision(shot, weight, grade):
+        h = summary.Hand(weight, False, 0.0, "L", grade=grade)
+        return summary.Decision("g", 0, shot, True, 0, h, h, "native", "first", thrown_loss=grade.loss, trail=[h])
+
+    draw = {"name": "Draw to the button", "kind": "draw", "make": 0.5, "odds": {}, "call": {"weight": 15}}
+    bad = summary.Grade("Inaccuracy", 0.50, 0.55, 0.3, {}, draw)
+    fine = summary.Grade("Excellent call", 0.50, 0.50, 0.3)
+    small = summary.Grade("Good call", 0.50, 0.52, 0.3, {}, draw)
+    assert summary.rules([decision(3, 32, small)] + [decision(s, 15, fine) for s in (1, 5, 7)]) == []
+    rs = summary.rules([decision(12, 32, bad), decision(14, 32, bad)] + [decision(s, 15, fine) for s in (1, 5, 7)])
+    assert [r.title for r in rs] == ["Look for the draw before you call the hit"] and "10 points" in rs[0].body
+    assert rs[0].examples[0].startswith("End 1, stone 13: hit at Peel (9 s)")
+
+
+def test_game_over_opens_the_summary(tmp_path, monkeypatch):
+    """At game over in a game against the AI the engine starts engine.summary on its log (its own
+    process) and says so; test engines (no log), drills and AI-vs-AI games start nothing."""
+    import subprocess
+    started = []
+    monkeypatch.setattr(subprocess, "Popen", lambda args, **kw: started.append(args))
+    eng = _fake_engine()
+    try:
+        over = {"type": "game_over", "totals": [6, 4], "result": [2, 0]}
+        eng.handle(over)
+        assert started == [] and eng.client.sent == []              # no log: a test engine
+        eng.log_path = tmp_path / "game_x.jsonl"
+        eng.handle(dict(over, replayed=True))                       # queued while the engine was away: the moment has passed
+        assert started == []
+        eng.handle(over)
+        assert [a[1:] for a in started] == [["-m", "engine.summary", str(eng.log_path), "--open"]]
+        assert [m["title"] for m in eng.client.sent if m["cmd"] == "panel"] == ["Game summary"]
+        eng.ai_teams = [0, 1]                                       # the AI plays both teams: nobody to summarise
+        eng.handle(over)
+        assert len(started) == 1
+    finally:
+        eng.searcher.close()
